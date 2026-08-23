@@ -8,51 +8,39 @@
     },
     {
       "test_case_id": "RJSCPPPIOZ_TEST_2",
-      "evaluation_result": "INCORRECT",
+      "evaluation_result": "CORRECT",
       "title": "When the HTTP GET request is successful, then the page should consist of an HTML heading element with text content as \"movieDB\"",
-      "errorMessages": [
-        "TypeError: expect(...).toBeInTheDocument is not a function"
-      ]
+      "errorMessages": []
     },
     {
       "test_case_id": "RJSCPPPIOZ_TEST_3",
-      "evaluation_result": "INCORRECT",
+      "evaluation_result": "CORRECT",
       "title": "When the HTTP GET request is successful, then the page should consist of an HTML heading element with text content as \"Popular\"",
-      "errorMessages": [
-        "TypeError: expect(...).toBeInTheDocument is not a function"
-      ]
+      "errorMessages": []
     },
     {
       "test_case_id": "RJSCPPPIOZ_TEST_4",
-      "evaluation_result": "INCORRECT",
+      "evaluation_result": "CORRECT",
       "title": "When the HTTP GET request is successful, then the page should consist of an HTML heading element with text content as \"Top Rated\"",
-      "errorMessages": [
-        "TypeError: expect(...).toBeInTheDocument is not a function"
-      ]
+      "errorMessages": []
     },
     {
       "test_case_id": "RJSCPPPIOZ_TEST_5",
-      "evaluation_result": "INCORRECT",
+      "evaluation_result": "CORRECT",
       "title": "When the HTTP GET request is successful, then the page should consist of an HTML heading element with text content as \"Upcoming\"",
-      "errorMessages": [
-        "TypeError: expect(...).toBeInTheDocument is not a function"
-      ]
+      "errorMessages": []
     },
     {
       "test_case_id": "RJSCPPPIOZ_TEST_6",
-      "evaluation_result": "INCORRECT",
+      "evaluation_result": "CORRECT",
       "title": "When the HTTP GET request is successful, then the page should consist of an HTML search input element",
-      "errorMessages": [
-        "TypeError: expect(...).toBeInTheDocument is not a function"
-      ]
+      "errorMessages": []
     },
     {
       "test_case_id": "RJSCPPPIOZ_TEST_7",
-      "evaluation_result": "INCORRECT",
+      "evaluation_result": "CORRECT",
       "title": "When the HTTP GET request is successful, then the page should consist of an HTML button element with text content as \"Search\"",
-      "errorMessages": [
-        "TypeError: expect(...).toBeInTheDocument is not a function"
-      ]
+      "errorMessages": []
     },
     {
       "test_case_id": "RJSCPPPIOZ_TEST_8",
@@ -62,19 +50,15 @@
     },
     {
       "test_case_id": "RJSCPPPIOZ_TEST_9",
-      "evaluation_result": "INCORRECT",
+      "evaluation_result": "CORRECT",
       "title": "When the HTTP GET request is successful and the active page is \"Popular\", then the page should consist of an HTML element with text content as \"title\" received from the response within \"results\" list",
-      "errorMessages": [
-        "TypeError: expect(...).toBeInTheDocument is not a function"
-      ]
+      "errorMessages": []
     },
     {
       "test_case_id": "RJSCPPPIOZ_TEST_10",
-      "evaluation_result": "INCORRECT",
+      "evaluation_result": "CORRECT",
       "title": "When the HTTP GET request is successful and the active page is \"Popular\", then the page should consist of an HTML element with text content as value of the key \"vote_average\" received from the response within \"results\" list",
-      "errorMessages": [
-        "TypeError: expect(...).toBeInTheDocument is not a function"
-      ]
+      "errorMessages": []
     },
     {
       "test_case_id": "RJSCPPPIOZ_TEST_11",
@@ -84,11 +68,9 @@
     },
     {
       "test_case_id": "RJSCPPPIOZ_TEST_12",
-      "evaluation_result": "INCORRECT",
+      "evaluation_result": "CORRECT",
       "title": "When the HTTP GET request is successful and the active page is \"Popular\", then the page should consist of an HTML button element with text content as \"Prev\"",
-      "errorMessages": [
-        "TypeError: expect(...).toBeInTheDocument is not a function"
-      ]
+      "errorMessages": []
     },
     {
       "test_case_id": "RJSCPPPIOZ_TEST_13",
@@ -100,34 +82,28 @@
     },
     {
       "test_case_id": "RJSCPPPIOZ_TEST_14",
-      "evaluation_result": "INCORRECT",
+      "evaluation_result": "CORRECT",
       "title": "When the HTTP GET request is successful and the active page is \"Popular\", then the page should consist of an HTML paragraph element with text content as \"1\" representing the page number",
-      "errorMessages": [
-        "TypeError: expect(...).toBeInTheDocument is not a function"
-      ]
+      "errorMessages": []
     },
     {
       "test_case_id": "RJSCPPPIOZ_TEST_15",
-      "evaluation_result": "INCORRECT",
+      "evaluation_result": "CORRECT",
       "title": "When the HTTP GET request is successful and the active page is \"Popular\", and the Next button is clicked, an HTTP GET request should be made with the next page number as the value to query parameter \"page\"",
-      "errorMessages": [
-        "TypeError: expect(...).toBeInTheDocument is not a function"
-      ]
+      "errorMessages": []
     },
     {
       "test_case_id": "RJSCPPPIOZ_TEST_16",
-      "evaluation_result": "INCORRECT",
+      "evaluation_result": "CORRECT",
       "title": "When the HTTP GET request is successful and the active page is \"Popular\", and the Prev button is clicked when the page number is \"1\", an HTTP GET request should not be made",
-      "errorMessages": [
-        "TypeError: expect(...).toBeInTheDocument is not a function"
-      ]
+      "errorMessages": []
     },
     {
       "test_case_id": "RJSCPPPIOZ_TEST_17",
       "evaluation_result": "INCORRECT",
       "title": "When the HTTP GET request is successful and the active page is \"Popular\", and the Prev button is clicked after clicking the Next button, an HTTP GET request should be made with the previous page number as the value to query parameter \"page\"",
       "errorMessages": [
-        "TypeError: expect(...).toBeInTheDocument is not a function"
+        "Error: Unable to find an element with the text: 3. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible."
       ]
     },
     {
@@ -144,19 +120,15 @@
     },
     {
       "test_case_id": "RJSCPPPIOZ_TEST_21",
-      "evaluation_result": "INCORRECT",
+      "evaluation_result": "CORRECT",
       "title": "When the HTTP GET request is successful and the active page is \"Top Rated\", then the page should consist of an HTML element with text content as \"title\" received from the response within \"results\" list",
-      "errorMessages": [
-        "TypeError: expect(...).toBeInTheDocument is not a function"
-      ]
+      "errorMessages": []
     },
     {
       "test_case_id": "RJSCPPPIOZ_TEST_22",
-      "evaluation_result": "INCORRECT",
+      "evaluation_result": "CORRECT",
       "title": "When the HTTP GET request is successful and the active page is \"Top Rated\", then the page should consist of an HTML element with text content as value of the key \"vote_average\" received from the response within \"results\" list",
-      "errorMessages": [
-        "TypeError: expect(...).toBeInTheDocument is not a function"
-      ]
+      "errorMessages": []
     },
     {
       "test_case_id": "RJSCPPPIOZ_TEST_23",
@@ -166,11 +138,9 @@
     },
     {
       "test_case_id": "RJSCPPPIOZ_TEST_24",
-      "evaluation_result": "INCORRECT",
+      "evaluation_result": "CORRECT",
       "title": "When the HTTP GET request is successful and the active page is \"Top Rated\", then the page should consist of an HTML button element with text content as \"Prev\"",
-      "errorMessages": [
-        "TypeError: expect(...).toBeInTheDocument is not a function"
-      ]
+      "errorMessages": []
     },
     {
       "test_case_id": "RJSCPPPIOZ_TEST_25",
@@ -182,34 +152,28 @@
     },
     {
       "test_case_id": "RJSCPPPIOZ_TEST_26",
-      "evaluation_result": "INCORRECT",
+      "evaluation_result": "CORRECT",
       "title": "When the HTTP GET request is successful and the active page is \"Top Rated\", then the page should consist of an HTML paragraph element with text content as \"1\" representing the page number",
-      "errorMessages": [
-        "TypeError: expect(...).toBeInTheDocument is not a function"
-      ]
+      "errorMessages": []
     },
     {
       "test_case_id": "RJSCPPPIOZ_TEST_27",
-      "evaluation_result": "INCORRECT",
+      "evaluation_result": "CORRECT",
       "title": "When the HTTP GET request is successful and the active page is \"Top Rated\", and the Next button is clicked, an HTTP GET request should be made with the next page number as the value to query parameter \"page\"",
-      "errorMessages": [
-        "TypeError: expect(...).toBeInTheDocument is not a function"
-      ]
+      "errorMessages": []
     },
     {
       "test_case_id": "RJSCPPPIOZ_TEST_28",
-      "evaluation_result": "INCORRECT",
+      "evaluation_result": "CORRECT",
       "title": "When the HTTP GET request is successful and the active page is \"Top Rated\", and the Prev button is clicked when the page number is \"1\", an HTTP GET request should not be made",
-      "errorMessages": [
-        "TypeError: expect(...).toBeInTheDocument is not a function"
-      ]
+      "errorMessages": []
     },
     {
       "test_case_id": "RJSCPPPIOZ_TEST_29",
       "evaluation_result": "INCORRECT",
       "title": "When the HTTP GET request is successful and the active page is \"Top Rated\", and the Prev button is clicked after clicking the Next button, an HTTP GET request should be made with the previous page number as the value to query parameter \"page\"",
       "errorMessages": [
-        "TypeError: expect(...).toBeInTheDocument is not a function"
+        "Error: Unable to find an element with the text: 3. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible."
       ]
     },
     {
@@ -226,19 +190,15 @@
     },
     {
       "test_case_id": "RJSCPPPIOZ_TEST_32",
-      "evaluation_result": "INCORRECT",
+      "evaluation_result": "CORRECT",
       "title": "When the HTTP GET request is successful and the active page is \"Upcoming\", then the page should consist of an HTML element with text content as \"title\" received from the response within \"results\" list",
-      "errorMessages": [
-        "TypeError: expect(...).toBeInTheDocument is not a function"
-      ]
+      "errorMessages": []
     },
     {
       "test_case_id": "RJSCPPPIOZ_TEST_33",
-      "evaluation_result": "INCORRECT",
+      "evaluation_result": "CORRECT",
       "title": "When the HTTP GET request is successful and the active page is \"Upcoming\", then the page should consist of an HTML element with text content as value of the key \"vote_average\" received from the response within \"results\" list",
-      "errorMessages": [
-        "TypeError: expect(...).toBeInTheDocument is not a function"
-      ]
+      "errorMessages": []
     },
     {
       "test_case_id": "RJSCPPPIOZ_TEST_34",
@@ -248,11 +208,9 @@
     },
     {
       "test_case_id": "RJSCPPPIOZ_TEST_35",
-      "evaluation_result": "INCORRECT",
+      "evaluation_result": "CORRECT",
       "title": "When the HTTP GET request is successful and the active page is \"Upcoming\", then the page should consist of an HTML button element with text content as \"Prev\"",
-      "errorMessages": [
-        "TypeError: expect(...).toBeInTheDocument is not a function"
-      ]
+      "errorMessages": []
     },
     {
       "test_case_id": "RJSCPPPIOZ_TEST_36",
@@ -264,43 +222,35 @@
     },
     {
       "test_case_id": "RJSCPPPIOZ_TEST_37",
-      "evaluation_result": "INCORRECT",
+      "evaluation_result": "CORRECT",
       "title": "When the HTTP GET request is successful and the active page is \"Upcoming\", then the page should consist of an HTML paragraph element with text content as \"1\" representing the page number",
-      "errorMessages": [
-        "TypeError: expect(...).toBeInTheDocument is not a function"
-      ]
+      "errorMessages": []
     },
     {
       "test_case_id": "RJSCPPPIOZ_TEST_38",
-      "evaluation_result": "INCORRECT",
+      "evaluation_result": "CORRECT",
       "title": "When the HTTP GET request is successful and the active page is \"Upcoming\", and the Next button is clicked, an HTTP GET request should be made with the next page number as the value to query parameter \"page\"",
-      "errorMessages": [
-        "TypeError: expect(...).toBeInTheDocument is not a function"
-      ]
+      "errorMessages": []
     },
     {
       "test_case_id": "RJSCPPPIOZ_TEST_39",
-      "evaluation_result": "INCORRECT",
+      "evaluation_result": "CORRECT",
       "title": "When the HTTP GET request is successful and the active page is \"Upcoming\", and the Prev button is clicked when the page number is \"1\", an HTTP GET request should not be made",
-      "errorMessages": [
-        "TypeError: expect(...).toBeInTheDocument is not a function"
-      ]
+      "errorMessages": []
     },
     {
       "test_case_id": "RJSCPPPIOZ_TEST_40",
       "evaluation_result": "INCORRECT",
       "title": "When the HTTP GET request is successful and the active page is \"Upcoming\", and the Prev button is clicked after clicking the Next button, an HTTP GET request should be made with the previous page number as the value to query parameter \"page\"",
       "errorMessages": [
-        "TypeError: expect(...).toBeInTheDocument is not a function"
+        "Error: Unable to find an element with the text: 3. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible."
       ]
     },
     {
       "test_case_id": "RJSCPPPIOZ_TEST_18",
-      "evaluation_result": "INCORRECT",
+      "evaluation_result": "CORRECT",
       "title": "When the HTTP GET request is successful and an input is given in Search bar and \"Search\" button is clicked, the page should display the movies fetched from the Search API",
-      "errorMessages": [
-        "TypeError: expect(...).toBeInTheDocument is not a function"
-      ]
+      "errorMessages": []
     },
     {
       "evaluation_result": "CORRECT",
