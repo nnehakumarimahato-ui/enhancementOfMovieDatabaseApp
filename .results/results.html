@@ -1,0 +1,1028 @@
+<html lang="en"><head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+            <title>ccbp test reporter</title>
+            <link href="https://unpkg.com/tailwindcss@^1.0/dist/tailwind.min.css" rel="stylesheet">
+            <link rel="preconnect" href="https://fonts.gstatic.com">
+	        <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+            <script src="https://kit.fontawesome.com/522ee478c4.js" crossorigin="anonymous"></script>
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/alpinejs/2.3.0/alpine.js"></script>
+            <script src="js/view.js"></script>
+        </head><body><div id="test-results">{
+  &quot;numFailedTestSuites&quot;: 4,
+  &quot;numFailedTests&quot;: 31,
+  &quot;numPassedTestSuites&quot;: 1,
+  &quot;numPassedTests&quot;: 10,
+  &quot;numPendingTestSuites&quot;: 0,
+  &quot;numPendingTests&quot;: 0,
+  &quot;numRuntimeErrorTestSuites&quot;: 0,
+  &quot;numTodoTests&quot;: 0,
+  &quot;numTotalTestSuites&quot;: 5,
+  &quot;numTotalTests&quot;: 41,
+  &quot;openHandles&quot;: [],
+  &quot;snapshot&quot;: {
+    &quot;added&quot;: 0,
+    &quot;didUpdate&quot;: false,
+    &quot;failure&quot;: false,
+    &quot;filesAdded&quot;: 0,
+    &quot;filesRemoved&quot;: 0,
+    &quot;filesRemovedList&quot;: [],
+    &quot;filesUnmatched&quot;: 0,
+    &quot;filesUpdated&quot;: 0,
+    &quot;matched&quot;: 0,
+    &quot;total&quot;: 0,
+    &quot;unchecked&quot;: 0,
+    &quot;uncheckedKeysByFile&quot;: [],
+    &quot;unmatched&quot;: 0,
+    &quot;updated&quot;: 0
+  },
+  &quot;startTime&quot;: 1787488698312,
+  &quot;success&quot;: false,
+  &quot;testResults&quot;: [
+    {
+      &quot;leaks&quot;: false,
+      &quot;numFailingTests&quot;: 14,
+      &quot;numPassingTests&quot;: 3,
+      &quot;numPendingTests&quot;: 0,
+      &quot;numTodoTests&quot;: 0,
+      &quot;openHandles&quot;: [],
+      &quot;perfStats&quot;: {
+        &quot;end&quot;: 1787488707154,
+        &quot;runtime&quot;: 7858,
+        &quot;slow&quot;: true,
+        &quot;start&quot;: 1787488699296
+      },
+      &quot;skipped&quot;: false,
+      &quot;snapshot&quot;: {
+        &quot;added&quot;: 0,
+        &quot;fileDeleted&quot;: false,
+        &quot;matched&quot;: 0,
+        &quot;unchecked&quot;: 0,
+        &quot;uncheckedKeys&quot;: [],
+        &quot;unmatched&quot;: 0,
+        &quot;updated&quot;: 0
+      },
+      &quot;testFilePath&quot;: &quot;/tmp/RJSCPPF09Y/src/__tests__/App.js&quot;,
+      &quot;testResults&quot;: [
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Home Route tests&quot;
+          ],
+          &quot;duration&quot;: 111,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Home Route testsWhen the Page is opened, an HTTP GET request should be made to the given \&quot;getPopularMoviesURL\&quot; to get the list of all popular movies &quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;When the Page is opened, an HTTP GET request should be made to the given \&quot;getPopularMoviesURL\&quot; to get the list of all popular movies &quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_1&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Home Route tests&quot;
+          ],
+          &quot;duration&quot;: 165,
+          &quot;failureDetails&quot;: [
+            {}
+          ],
+          &quot;failureMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function\n    at Object.&lt;anonymous&gt; (/tmp/RJSCPPF09Y/src/__tests__/App.js:181:23)&quot;
+          ],
+          &quot;fullName&quot;: &quot;Home Route testsWhen the HTTP GET request is successful, then the page should consist of an HTML heading element with text content as \&quot;movieDB\&quot;&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;failed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful, then the page should consist of an HTML heading element with text content as \&quot;movieDB\&quot;&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_2&quot;,
+          &quot;errorMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function&quot;
+          ]
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Home Route tests&quot;
+          ],
+          &quot;duration&quot;: 45,
+          &quot;failureDetails&quot;: [
+            {}
+          ],
+          &quot;failureMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function\n    at Object.&lt;anonymous&gt; (/tmp/RJSCPPF09Y/src/__tests__/App.js:202:42)\n    at Promise.then.completed (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/utils.js:276:28)\n    at new Promise (&lt;anonymous&gt;)\n    at callAsyncCircusFn (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/utils.js:216:10)\n    at _callCircusTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:212:40)\n    at _runTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:149:3)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:63:9)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:57:9)\n    at run (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:25:3)\n    at runAndTransformResultsToJestFormat (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:176:21)\n    at jestAdapter (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:109:19)\n    at runTestInternal (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:380:16)\n    at runTest (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:472:34)&quot;
+          ],
+          &quot;fullName&quot;: &quot;Home Route testsWhen the HTTP GET request is successful, then the page should consist of an HTML heading element with text content as \&quot;Popular\&quot;&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;failed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful, then the page should consist of an HTML heading element with text content as \&quot;Popular\&quot;&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_3&quot;,
+          &quot;errorMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function&quot;
+          ]
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Home Route tests&quot;
+          ],
+          &quot;duration&quot;: 49,
+          &quot;failureDetails&quot;: [
+            {}
+          ],
+          &quot;failureMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function\n    at Object.&lt;anonymous&gt; (/tmp/RJSCPPF09Y/src/__tests__/App.js:233:7)\n    at Promise.then.completed (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/utils.js:276:28)\n    at new Promise (&lt;anonymous&gt;)\n    at callAsyncCircusFn (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/utils.js:216:10)\n    at _callCircusTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:212:40)\n    at _runTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:149:3)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:63:9)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:57:9)\n    at run (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:25:3)\n    at runAndTransformResultsToJestFormat (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:176:21)\n    at jestAdapter (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:109:19)\n    at runTestInternal (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:380:16)\n    at runTest (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:472:34)&quot;
+          ],
+          &quot;fullName&quot;: &quot;Home Route testsWhen the HTTP GET request is successful, then the page should consist of an HTML heading element with text content as \&quot;Top Rated\&quot;&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;failed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful, then the page should consist of an HTML heading element with text content as \&quot;Top Rated\&quot;&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_4&quot;,
+          &quot;errorMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function&quot;
+          ]
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Home Route tests&quot;
+          ],
+          &quot;duration&quot;: 32,
+          &quot;failureDetails&quot;: [
+            {}
+          ],
+          &quot;failureMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function\n    at Object.&lt;anonymous&gt; (/tmp/RJSCPPF09Y/src/__tests__/App.js:258:7)\n    at Promise.then.completed (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/utils.js:276:28)\n    at new Promise (&lt;anonymous&gt;)\n    at callAsyncCircusFn (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/utils.js:216:10)\n    at _callCircusTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:212:40)\n    at _runTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:149:3)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:63:9)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:57:9)\n    at run (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:25:3)\n    at runAndTransformResultsToJestFormat (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:176:21)\n    at jestAdapter (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:109:19)\n    at runTestInternal (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:380:16)\n    at runTest (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:472:34)&quot;
+          ],
+          &quot;fullName&quot;: &quot;Home Route testsWhen the HTTP GET request is successful, then the page should consist of an HTML heading element with text content as \&quot;Upcoming\&quot;&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;failed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful, then the page should consist of an HTML heading element with text content as \&quot;Upcoming\&quot;&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_5&quot;,
+          &quot;errorMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function&quot;
+          ]
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Home Route tests&quot;
+          ],
+          &quot;duration&quot;: 85,
+          &quot;failureDetails&quot;: [
+            {}
+          ],
+          &quot;failureMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function\n    at Object.&lt;anonymous&gt; (/tmp/RJSCPPF09Y/src/__tests__/App.js:279:22)\n    at _callCircusTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:212:5)\n    at _runTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:149:3)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:63:9)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:57:9)\n    at run (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:25:3)\n    at runAndTransformResultsToJestFormat (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:176:21)\n    at jestAdapter (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:109:19)\n    at runTestInternal (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:380:16)\n    at runTest (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:472:34)&quot;
+          ],
+          &quot;fullName&quot;: &quot;Home Route testsWhen the HTTP GET request is successful, then the page should consist of an HTML search input element&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;failed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful, then the page should consist of an HTML search input element&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_6&quot;,
+          &quot;errorMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function&quot;
+          ]
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Home Route tests&quot;
+          ],
+          &quot;duration&quot;: 43,
+          &quot;failureDetails&quot;: [
+            {}
+          ],
+          &quot;failureMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function\n    at Object.&lt;anonymous&gt; (/tmp/RJSCPPF09Y/src/__tests__/App.js:300:23)\n    at Promise.then.completed (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/utils.js:276:28)\n    at new Promise (&lt;anonymous&gt;)\n    at callAsyncCircusFn (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/utils.js:216:10)\n    at _callCircusTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:212:40)\n    at _runTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:149:3)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:63:9)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:57:9)\n    at run (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:25:3)\n    at runAndTransformResultsToJestFormat (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:176:21)\n    at jestAdapter (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:109:19)\n    at runTestInternal (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:380:16)\n    at runTest (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:472:34)&quot;
+          ],
+          &quot;fullName&quot;: &quot;Home Route testsWhen the HTTP GET request is successful, then the page should consist of an HTML button element with text content as \&quot;Search\&quot;&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;failed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful, then the page should consist of an HTML button element with text content as \&quot;Search\&quot;&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_7&quot;,
+          &quot;errorMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function&quot;
+          ]
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Home Route tests&quot;
+          ],
+          &quot;duration&quot;: 158,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Home Route testsWhen the HTTP GET request is successful and the active page is \&quot;Popular\&quot;, then the page should consist of an HTML image element with src as the value of the key \&quot;poster_path\&quot; received from the response within \&quot;results\&quot; list&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful and the active page is \&quot;Popular\&quot;, then the page should consist of an HTML image element with src as the value of the key \&quot;poster_path\&quot; received from the response within \&quot;results\&quot; list&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_8&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Home Route tests&quot;
+          ],
+          &quot;duration&quot;: 84,
+          &quot;failureDetails&quot;: [
+            {}
+          ],
+          &quot;failureMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function\n    at Object.&lt;anonymous&gt; (/tmp/RJSCPPF09Y/src/__tests__/App.js:362:7)\n    at _callCircusTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:212:5)\n    at _runTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:149:3)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:63:9)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:57:9)\n    at run (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:25:3)\n    at runAndTransformResultsToJestFormat (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:176:21)\n    at jestAdapter (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:109:19)\n    at runTestInternal (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:380:16)\n    at runTest (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:472:34)&quot;
+          ],
+          &quot;fullName&quot;: &quot;Home Route testsWhen the HTTP GET request is successful and the active page is \&quot;Popular\&quot;, then the page should consist of an HTML element with text content as \&quot;title\&quot; received from the response within \&quot;results\&quot; list&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;failed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful and the active page is \&quot;Popular\&quot;, then the page should consist of an HTML element with text content as \&quot;title\&quot; received from the response within \&quot;results\&quot; list&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_9&quot;,
+          &quot;errorMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function&quot;
+          ]
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Home Route tests&quot;
+          ],
+          &quot;duration&quot;: 81,
+          &quot;failureDetails&quot;: [
+            {}
+          ],
+          &quot;failureMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function\n    at Object.&lt;anonymous&gt; (/tmp/RJSCPPF09Y/src/__tests__/App.js:400:7)\n    at _callCircusTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:212:5)\n    at _runTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:149:3)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:63:9)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:57:9)\n    at run (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:25:3)\n    at runAndTransformResultsToJestFormat (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:176:21)\n    at jestAdapter (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:109:19)\n    at runTestInternal (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:380:16)\n    at runTest (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:472:34)&quot;
+          ],
+          &quot;fullName&quot;: &quot;Home Route testsWhen the HTTP GET request is successful and the active page is \&quot;Popular\&quot;, then the page should consist of an HTML element with text content as value of the key \&quot;vote_average\&quot; received from the response within \&quot;results\&quot; list&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;failed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful and the active page is \&quot;Popular\&quot;, then the page should consist of an HTML element with text content as value of the key \&quot;vote_average\&quot; received from the response within \&quot;results\&quot; list&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_10&quot;,
+          &quot;errorMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function&quot;
+          ]
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Home Route tests&quot;
+          ],
+          &quot;duration&quot;: 202,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Home Route testsWhen the HTTP GET request is successful and the active page is \&quot;Popular\&quot;, then the page should consist of an HTML button element with text content as \&quot;View Details\&quot;&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful and the active page is \&quot;Popular\&quot;, then the page should consist of an HTML button element with text content as \&quot;View Details\&quot;&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_11&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Home Route tests&quot;
+          ],
+          &quot;duration&quot;: 154,
+          &quot;failureDetails&quot;: [
+            {}
+          ],
+          &quot;failureMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function\n    at Object.&lt;anonymous&gt; (/tmp/RJSCPPF09Y/src/__tests__/App.js:463:24)\n    at _callCircusTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:212:5)\n    at _runTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:149:3)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:63:9)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:57:9)\n    at run (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:25:3)\n    at runAndTransformResultsToJestFormat (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:176:21)\n    at jestAdapter (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:109:19)\n    at runTestInternal (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:380:16)\n    at runTest (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:472:34)&quot;
+          ],
+          &quot;fullName&quot;: &quot;Home Route testsWhen the HTTP GET request is successful and the active page is \&quot;Popular\&quot;, then the page should consist of an HTML button element with text content as \&quot;Prev\&quot;&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;failed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful and the active page is \&quot;Popular\&quot;, then the page should consist of an HTML button element with text content as \&quot;Prev\&quot;&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_12&quot;,
+          &quot;errorMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function&quot;
+          ]
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Home Route tests&quot;
+          ],
+          &quot;duration&quot;: 395,
+          &quot;failureDetails&quot;: [
+            {
+              &quot;name&quot;: &quot;TestingLibraryElementError&quot;
+            }
+          ],
+          &quot;failureMessages&quot;: [
+            &quot;TestingLibraryElementError: Unable to find an accessible element with the role \&quot;button\&quot; and name `/Next/i`\n\nHere are the accessible roles:\n\n  navigation:\n\n  Name \&quot;\&quot;:\n  \u001b[36m&lt;nav\u001b[39m\n    \u001b[33mclass\u001b[39m=\u001b[32m\&quot;navbar\&quot;\u001b[39m\n  \u001b[36m/&gt;\u001b[39m\n\n  --------------------------------------------------\n  heading:\n\n  Name \&quot;movieDB\&quot;:\n  \u001b[36m&lt;h1\u001b[39m\n    \u001b[33mclass\u001b[39m=\u001b[32m\&quot;logo-title\&quot;\u001b[39m\n  \u001b[36m/&gt;\u001b[39m\n\n  --------------------------------------------------\n  textbox:\n\n  Name \&quot;\&quot;:\n  \u001b[36m&lt;input\u001b[39m\n    \u001b[33mclass\u001b[39m=\u001b[32m\&quot;search-input\&quot;\u001b[39m\n    \u001b[33mplaceholder\u001b[39m=\u001b[32m\&quot;Search movie...\&quot;\u001b[39m\n    \u001b[33mtype\u001b[39m=\u001b[32m\&quot;text\&quot;\u001b[39m\n    \u001b[33mvalue\u001b[39m=\u001b[32m\&quot;\&quot;\u001b[39m\n  \u001b[36m/&gt;\u001b[39m\n\n  --------------------------------------------------\n  button:\n\n  Name \&quot;Search\&quot;:\n  \u001b[36m&lt;button\u001b[39m\n    \u001b[33mclass\u001b[39m=\u001b[32m\&quot;search-btn\&quot;\u001b[39m\n    \u001b[33mtype\u001b[39m=\u001b[32m\&quot;submit\&quot;\u001b[39m\n  \u001b[36m/&gt;\u001b[39m\n\n  --------------------------------------------------\n  list:\n\n  Name \&quot;\&quot;:\n  \u001b[36m&lt;ul\u001b[39m\n    \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-menu\&quot;\u001b[39m\n  \u001b[36m/&gt;\u001b[39m\n\n  --------------------------------------------------\n  listitem:\n\n  Name \&quot;\&quot;:\n  \u001b[36m&lt;li\u001b[39m\n    \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-item\&quot;\u001b[39m\n  \u001b[36m/&gt;\u001b[39m\n\n  Name \&quot;\&quot;:\n  \u001b[36m&lt;li\u001b[39m\n    \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-item\&quot;\u001b[39m\n  \u001b[36m/&gt;\u001b[39m\n\n  Name \&quot;\&quot;:\n  \u001b[36m&lt;li\u001b[39m\n    \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-item\&quot;\u001b[39m\n  \u001b[36m/&gt;\u001b[39m\n\n  --------------------------------------------------\n  link:\n\n  Name \&quot;Popular\&quot;:\n  \u001b[36m&lt;a\u001b[39m\n    \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-link\&quot;\u001b[39m\n    \u001b[33mhref\u001b[39m=\u001b[32m\&quot;/\&quot;\u001b[39m\n  \u001b[36m/&gt;\u001b[39m\n\n  Name \&quot;Top Rated\&quot;:\n  \u001b[36m&lt;a\u001b[39m\n    \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-link\&quot;\u001b[39m\n    \u001b[33mhref\u001b[39m=\u001b[32m\&quot;/top-rated\&quot;\u001b[39m\n  \u001b[36m/&gt;\u001b[39m\n\n  Name \&quot;Upcoming\&quot;:\n  \u001b[36m&lt;a\u001b[39m\n    \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-link\&quot;\u001b[39m\n    \u001b[33mhref\u001b[39m=\u001b[32m\&quot;/upcoming\&quot;\u001b[39m\n  \u001b[36m/&gt;\u001b[39m\n\n  --------------------------------------------------\n\nIgnored nodes: comments, script, style\n\u001b[36m&lt;body&gt;\u001b[39m\n  \u001b[36m&lt;div&gt;\u001b[39m\n    \u001b[36m&lt;div\u001b[39m\n      \u001b[33mclass\u001b[39m=\u001b[32m\&quot;app-container\&quot;\u001b[39m\n    \u001b[36m&gt;\u001b[39m\n      \u001b[36m&lt;nav\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;navbar\&quot;\u001b[39m\n      \u001b[36m&gt;\u001b[39m\n        \u001b[36m&lt;h1\u001b[39m\n          \u001b[33mclass\u001b[39m=\u001b[32m\&quot;logo-title\&quot;\u001b[39m\n        \u001b[36m&gt;\u001b[39m\n          \u001b[0mmovieDB\u001b[0m\n        \u001b[36m&lt;/h1&gt;\u001b[39m\n        \u001b[36m&lt;form\u001b[39m\n          \u001b[33mclass\u001b[39m=\u001b[32m\&quot;search-form\&quot;\u001b[39m\n        \u001b[36m&gt;\u001b[39m\n          \u001b[36m&lt;input\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\&quot;search-input\&quot;\u001b[39m\n            \u001b[33mplaceholder\u001b[39m=\u001b[32m\&quot;Search movie...\&quot;\u001b[39m\n            \u001b[33mtype\u001b[39m=\u001b[32m\&quot;text\&quot;\u001b[39m\n            \u001b[33mvalue\u001b[39m=\u001b[32m\&quot;\&quot;\u001b[39m\n          \u001b[36m/&gt;\u001b[39m\n          \u001b[36m&lt;button\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\&quot;search-btn\&quot;\u001b[39m\n            \u001b[33mtype\u001b[39m=\u001b[32m\&quot;submit\&quot;\u001b[39m\n          \u001b[36m&gt;\u001b[39m\n            \u001b[0mSearch\u001b[0m\n          \u001b[36m&lt;/button&gt;\u001b[39m\n        \u001b[36m&lt;/form&gt;\u001b[39m\n        \u001b[36m&lt;ul\u001b[39m\n          \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-menu\&quot;\u001b[39m\n        \u001b[36m&gt;\u001b[39m\n          \u001b[36m&lt;li\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-item\&quot;\u001b[39m\n          \u001b[36m&gt;\u001b[39m\n            \u001b[36m&lt;a\u001b[39m\n              \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-link\&quot;\u001b[39m\n              \u001b[33mhref\u001b[39m=\u001b[32m\&quot;/\&quot;\u001b[39m\n            \u001b[36m&gt;\u001b[39m\n              \u001b[0mPopular\u001b[0m\n            \u001b[36m&lt;/a&gt;\u001b[39m\n          \u001b[36m&lt;/li&gt;\u001b[39m\n          \u001b[36m&lt;li\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-item\&quot;\u001b[39m\n          \u001b[36m&gt;\u001b[39m\n            \u001b[36m&lt;a\u001b[39m\n              \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-link\&quot;\u001b[39m\n              \u001b[33mhref\u001b[39m=\u001b[32m\&quot;/top-rated\&quot;\u001b[39m\n            \u001b[36m&gt;\u001b[39m\n              \u001b[0mTop Rated\u001b[0m\n            \u001b[36m&lt;/a&gt;\u001b[39m\n          \u001b[36m&lt;/li&gt;\u001b[39m\n          \u001b[36m&lt;li\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-item\&quot;\u001b[39m\n          \u001b[36m&gt;\u001b[39m\n            \u001b[36m&lt;a\u001b[39m\n              \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-link\&quot;\u001b[39m\n              \u001b[33mhref\u001b[39m=\u001b[32m\&quot;/upcoming\&quot;\u001b[39m\n            \u001b[36m&gt;\u001b[39m\n              \u001b[0mUpcoming\u001b[0m\n            \u001b[36m&lt;/a&gt;\u001b[39m\n          \u001b[36m&lt;/li&gt;\u001b[39m\n        \u001b[36m&lt;/ul&gt;\u001b[39m\n      \u001b[36m&lt;/nav&gt;\u001b[39m\n      \u001b[36m&lt;div\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;page-container\&quot;\u001b[39m\n      \u001b[36m&gt;\u001b[39m\n        \u001b[36m&lt;div\u001b[39m\n          \u001b[33mclass\u001b[39m=\u001b[32m\&quot;loader-container\&quot;\u001b[39m\n        \u001b[36m&gt;\u001b[39m\n          \u001b[36m&lt;div\u001b[39m\n            \u001b[33maria-busy\u001b[39m=\u001b[32m\&quot;true\&quot;\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\&quot;\&quot;\u001b[39m\n          \u001b[36m&gt;\u001b[39m\n            \u001b[36m&lt;svg\u001b[39m\n              \u001b[33maria-label\u001b[39m=\u001b[32m\&quot;audio-loading\&quot;\u001b[39m\n              \u001b[33mheight\u001b[39m=\u001b[32m\&quot;50\&quot;\u001b[39m\n              \u001b[33mviewBox\u001b[39m=\u001b[32m\&quot;0 0 38 38\&quot;\u001b[39m\n              \u001b[33mwidth\u001b[39m=\u001b[32m\&quot;50\&quot;\u001b[39m\n              \u001b[33mxmlns\u001b[39m=\u001b[32m\&quot;http://www.w3.org/2000/svg\&quot;\u001b[39m\n            \u001b[36m&gt;\u001b[39m\n              \u001b[36m&lt;defs&gt;\u001b[39m\n                \u001b[36m&lt;lineargradient\u001b[39m\n                  \u001b[33mid\u001b[39m=\u001b[32m\&quot;a\&quot;\u001b[39m\n                  \u001b[33mx1\u001b[39m=\u001b[32m\&quot;8.042%\&quot;\u001b[39m\n                  \u001b[33mx2\u001b[39m=\u001b[32m\&quot;65.682%\&quot;\u001b[39m\n                  \u001b[33my1\u001b[39m=\u001b[32m\&quot;0%\&quot;\u001b[39m\n                  \u001b[33my2\u001b[39m=\u001b[32m\&quot;23.865%\&quot;\u001b[39m\n                \u001b[36m&gt;\u001b[39m\n                  \u001b[36m&lt;stop\u001b[39m\n                    \u001b[33moffset\u001b[39m=\u001b[32m\&quot;0%\&quot;\u001b[39m\n                    \u001b[33mstop-color\u001b[39m=\u001b[32m\&quot;#03b8e5\&quot;\u001b[39m\n                    \u001b[33mstop-opacity\u001b[39m=\u001b[32m\&quot;0\&quot;\u001b[39m\n                  \u001b[36m/&gt;\u001b[39m\n                  \u001b[36m&lt;stop\u001b[39m\n                    \u001b[33moffset\u001b[39m=\u001b[32m\&quot;63.146%\&quot;\u001b[39m\n                    \u001b[33mstop-color\u001b[39m=\u001b[32m\&quot;#03b8e5\&quot;\u001b[39m\n                    \u001b[33mstop-opacity\u001b[39m=\u001b[32m\&quot;.631\&quot;\u001b[39m\n                  \u001b[36m/&gt;\u001b[39m\n                  \u001b[36m&lt;stop\u001b[39m\n                    \u001b[33moffset\u001b[39m=\u001b[32m\&quot;100%\&quot;\u001b[39m\n                    \u001b[33mstop-color\u001b[39m=\u001b[32m\&quot;#03b8e5\&quot;\u001b[39m\n                  \u001b[36m/&gt;\u001b[39m\n                \u001b[36m&lt;/lineargradient&gt;\u001b[39m\n              \u001b[36m&lt;/defs&gt;\u001b[39m\n              \u001b[36m&lt;g\u001b[39m\n                \u001b[33mfill\u001b[39m=\u001b[32m\&quot;none\&quot;\u001b[39m\n                \u001b[33mfill-rule\u001b[39m=\u001b[32m\&quot;evenodd\&quot;\u001b[39m\n              \u001b[36m&gt;\u001b[39m\n                \u001b[36m&lt;g\u001b[39m\n                  \u001b[33mtransform\u001b[39m=\u001b[32m\&quot;translate(1 1)\&quot;\u001b[39m\n                \u001b[36m&gt;\u001b[39m\n                  \u001b[36m&lt;path\u001b[39m\n                    \u001b[33md\u001b[39m=\u001b[32m\&quot;M36 18c0-9.94-8.06-18-18-18\&quot;\u001b[39m\n                    \u001b[33mid\u001b[39m=\u001b[32m\&quot;Oval-2\&quot;\u001b[39m\n                    \u001b[33mstroke\u001b[39m=\u001b[32m\&quot;#03b8e5\&quot;\u001b[39m\n                    \u001b[33mstroke-width\u001b[39m=\u001b[32m\&quot;2\&quot;\u001b[39m\n                  \u001b[36m&gt;\u001b[39m\n                    \u001b[36m&lt;animatetransform\u001b[39m\n                      \u001b[33mattributeName\u001b[39m=\u001b[32m\&quot;transform\&quot;\u001b[39m\n                      \u001b[33mdur\u001b[39m=\u001b[32m\&quot;0.9s\&quot;\u001b[39m\n                      \u001b[33mfrom\u001b[39m=\u001b[32m\&quot;0 18 18\&quot;\u001b[39m\n                      \u001b[33mrepeatCount\u001b[39m=\u001b[32m\&quot;indefinite\&quot;\u001b[39m\n                      \u001b[33mto\u001b[39m=\u001b[32m\&quot;360 18 18\&quot;\u001b[39m\n                      \u001b[33mtype\u001b[39m=\u001b[32m\&quot;rotate\&quot;\u001b[39m\n                    \u001b[36m/&gt;\u001b[39m\n                  \u001b[36m&lt;/path&gt;\u001b[39m\n                  \u001b[36m&lt;circle\u001b[39m\n                    \u001b[33mcx\u001b[39m=\u001b[32m\&quot;36\&quot;\u001b[39m\n                    \u001b[33mcy\u001b[39m=\u001b[32m\&quot;18\&quot;\u001b[39m\n                    \u001b[33mfill\u001b[39m=\u001b[32m\&quot;#fff\&quot;\u001b[39m\n                    \u001b[33mr\u001b[39m=\u001b[32m\&quot;1\&quot;\u001b[39m\n                  \u001b[36m&gt;\u001b[39m\n                    \u001b[36m&lt;animatetransform\u001b[39m\n                      \u001b[33mattributeName\u001b[39m=\u001b[32m\&quot;transform\&quot;\u001b[39m\n                      \u001b[33mdur\u001b[39m=\u001b[32m\&quot;0.9s\&quot;\u001b[39m\n                      \u001b[33mfrom\u001b[39m=\u001b[32m\&quot;0 18 18\&quot;\u001b[39m\n                      \u001b[33mrepeatCount\u001b[39m=\u001b[32m\&quot;indefinite\&quot;\u001b[39m\n                      \u001b[33mto\u001b[39m=\u001b[32m\&quot;360 18 18\&quot;\u001b[39m\n                      \u001b[33mtype\u001b[39m=\u001b[32m\&quot;rotate\&quot;\u001b[39m\n                    \u001b[36m/&gt;\u001b[39m\n                  \u001b[36m&lt;/circle&gt;\u001b[39m\n                \u001b[36m&lt;/g&gt;\u001b[39m\n              \u001b[36m&lt;/g&gt;\u001b[39m\n            \u001b[36m&lt;/svg&gt;\u001b[39m\n          \u001b[36m&lt;/div&gt;\u001b[39m\n        \u001b[36m&lt;/div&gt;\u001b[39m\n      \u001b[36m&lt;/div&gt;\u001b[39m\n    \u001b[36m&lt;/div&gt;\u001b[39m\n  \u001b[36m&lt;/div&gt;\u001b[39m\n\u001b[36m&lt;/body&gt;\u001b[39m\n    at Object.getElementError (/tmp/RJSCPPF09Y/node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/config.js:37:19)\n    at /tmp/RJSCPPF09Y/node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/query-helpers.js:76:38\n    at /tmp/RJSCPPF09Y/node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/query-helpers.js:52:17\n    at getByRole (/tmp/RJSCPPF09Y/node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/query-helpers.js:95:19)\n    at Object.&lt;anonymous&gt; (/tmp/RJSCPPF09Y/src/__tests__/App.js:483:31)\n    at Promise.then.completed (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/utils.js:276:28)\n    at new Promise (&lt;anonymous&gt;)\n    at callAsyncCircusFn (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/utils.js:216:10)\n    at _callCircusTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:212:40)\n    at _runTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:149:3)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:63:9)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:57:9)\n    at run (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:25:3)\n    at runAndTransformResultsToJestFormat (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:176:21)\n    at jestAdapter (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:109:19)\n    at runTestInternal (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:380:16)\n    at runTest (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:472:34)&quot;
+          ],
+          &quot;fullName&quot;: &quot;Home Route testsWhen the HTTP GET request is successful and the active page is \&quot;Popular\&quot;, then the page should consist of an HTML button element with text content as \&quot;Next\&quot;&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;failed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful and the active page is \&quot;Popular\&quot;, then the page should consist of an HTML button element with text content as \&quot;Next\&quot;&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_13&quot;,
+          &quot;errorMessages&quot;: [
+            &quot;TestingLibraryElementError: Unable to find an accessible element with the role \&quot;button\&quot; and name `/Next/i`&quot;
+          ]
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Home Route tests&quot;
+          ],
+          &quot;duration&quot;: 63,
+          &quot;failureDetails&quot;: [
+            {}
+          ],
+          &quot;failureMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function\n    at Object.&lt;anonymous&gt; (/tmp/RJSCPPF09Y/src/__tests__/App.js:510:24)\n    at _callCircusTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:212:5)\n    at _runTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:149:3)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:63:9)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:57:9)\n    at run (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:25:3)\n    at runAndTransformResultsToJestFormat (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:176:21)\n    at jestAdapter (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:109:19)\n    at runTestInternal (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:380:16)\n    at runTest (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:472:34)&quot;
+          ],
+          &quot;fullName&quot;: &quot;Home Route testsWhen the HTTP GET request is successful and the active page is \&quot;Popular\&quot;, then the page should consist of an HTML paragraph element with text content as \&quot;1\&quot; representing the page number&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;failed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful and the active page is \&quot;Popular\&quot;, then the page should consist of an HTML paragraph element with text content as \&quot;1\&quot; representing the page number&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_14&quot;,
+          &quot;errorMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function&quot;
+          ]
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Home Route tests&quot;
+          ],
+          &quot;duration&quot;: 85,
+          &quot;failureDetails&quot;: [
+            {}
+          ],
+          &quot;failureMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function\n    at Object.&lt;anonymous&gt; (/tmp/RJSCPPF09Y/src/__tests__/App.js:534:24)\n    at _callCircusTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:212:5)\n    at _runTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:149:3)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:63:9)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:57:9)\n    at run (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:25:3)\n    at runAndTransformResultsToJestFormat (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:176:21)\n    at jestAdapter (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:109:19)\n    at runTestInternal (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:380:16)\n    at runTest (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:472:34)&quot;
+          ],
+          &quot;fullName&quot;: &quot;Home Route testsWhen the HTTP GET request is successful and the active page is \&quot;Popular\&quot;, and the Next button is clicked, an HTTP GET request should be made with the next page number as the value to query parameter \&quot;page\&quot;&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;failed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful and the active page is \&quot;Popular\&quot;, and the Next button is clicked, an HTTP GET request should be made with the next page number as the value to query parameter \&quot;page\&quot;&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_15&quot;,
+          &quot;errorMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function&quot;
+          ]
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Home Route tests&quot;
+          ],
+          &quot;duration&quot;: 38,
+          &quot;failureDetails&quot;: [
+            {}
+          ],
+          &quot;failureMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function\n    at Object.&lt;anonymous&gt; (/tmp/RJSCPPF09Y/src/__tests__/App.js:558:24)\n    at _callCircusTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:212:5)\n    at _runTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:149:3)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:63:9)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:57:9)\n    at run (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:25:3)\n    at runAndTransformResultsToJestFormat (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:176:21)\n    at jestAdapter (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:109:19)\n    at runTestInternal (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:380:16)\n    at runTest (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:472:34)&quot;
+          ],
+          &quot;fullName&quot;: &quot;Home Route testsWhen the HTTP GET request is successful and the active page is \&quot;Popular\&quot;, and the Prev button is clicked when the page number is \&quot;1\&quot;, an HTTP GET request should not be made&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;failed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful and the active page is \&quot;Popular\&quot;, and the Prev button is clicked when the page number is \&quot;1\&quot;, an HTTP GET request should not be made&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_16&quot;,
+          &quot;errorMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function&quot;
+          ]
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Home Route tests&quot;
+          ],
+          &quot;duration&quot;: 74,
+          &quot;failureDetails&quot;: [
+            {}
+          ],
+          &quot;failureMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function\n    at Object.&lt;anonymous&gt; (/tmp/RJSCPPF09Y/src/__tests__/App.js:587:24)\n    at _callCircusTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:212:5)\n    at _runTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:149:3)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:63:9)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:57:9)\n    at run (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:25:3)\n    at runAndTransformResultsToJestFormat (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:176:21)\n    at jestAdapter (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:109:19)\n    at runTestInternal (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:380:16)\n    at runTest (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:472:34)&quot;
+          ],
+          &quot;fullName&quot;: &quot;Home Route testsWhen the HTTP GET request is successful and the active page is \&quot;Popular\&quot;, and the Prev button is clicked after clicking the Next button, an HTTP GET request should be made with the previous page number as the value to query parameter \&quot;page\&quot;&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;failed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful and the active page is \&quot;Popular\&quot;, and the Prev button is clicked after clicking the Next button, an HTTP GET request should be made with the previous page number as the value to query parameter \&quot;page\&quot;&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_17&quot;,
+          &quot;errorMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function&quot;
+          ]
+        }
+      ],
+      &quot;failureMessage&quot;: &quot;  ● :::RJSCPPPIOZ_TEST_SUITE_1:::Home Route tests › :::RJSCPPPIOZ_TEST_2:::When the HTTP GET request is successful, then the page should consist of an HTML heading element with text content as \&quot;movieDB\&quot;:::5:::\n\n    TypeError: expect(...).toBeInTheDocument is not a function\n\n      179 |       exact: false,\n      180 |     })\n    &gt; 181 |     expect(headingEl).toBeInTheDocument()\n          |                       ^\n      182 |   })\n      183 |\n      184 |   it(&#x27;:::RJSCPPPIOZ_TEST_3:::When the HTTP GET request is successful, then the page should consist of an HTML heading element with text content as \&quot;Popular\&quot;:::5:::&#x27;, async () =&gt; {\n\n      at Object.&lt;anonymous&gt; (src/__tests__/App.js:181:23)\n\n  ● :::RJSCPPPIOZ_TEST_SUITE_1:::Home Route tests › :::RJSCPPPIOZ_TEST_3:::When the HTTP GET request is successful, then the page should consist of an HTML heading element with text content as \&quot;Popular\&quot;:::5:::\n\n    TypeError: expect(...).toBeInTheDocument is not a function\n\n      200 |     renderWithBrowserRouter(&lt;App /&gt;)\n      201 |\n    &gt; 202 |     expect(screen.getByText(/Popular/i)).toBeInTheDocument()\n          |                                          ^\n      203 |\n      204 |     expect(mockFetchFunction).toReturnWith(\n      205 |       Promise.resolve({\n\n      at Object.&lt;anonymous&gt; (src/__tests__/App.js:202:42)\n\n  ● :::RJSCPPPIOZ_TEST_SUITE_1:::Home Route tests › :::RJSCPPPIOZ_TEST_4:::When the HTTP GET request is successful, then the page should consist of an HTML heading element with text content as \&quot;Top Rated\&quot;:::5:::\n\n    TypeError: expect(...).toBeInTheDocument is not a function\n\n      231 |         exact: false,\n      232 |       }),\n    &gt; 233 |     ).toBeInTheDocument()\n          |       ^\n      234 |   })\n      235 |\n      236 |   it(&#x27;:::RJSCPPPIOZ_TEST_5:::When the HTTP GET request is successful, then the page should consist of an HTML heading element with text content as \&quot;Upcoming\&quot;:::5:::&#x27;, async () =&gt; {\n\n      at Object.&lt;anonymous&gt; (src/__tests__/App.js:233:7)\n\n  ● :::RJSCPPPIOZ_TEST_SUITE_1:::Home Route tests › :::RJSCPPPIOZ_TEST_5:::When the HTTP GET request is successful, then the page should consist of an HTML heading element with text content as \&quot;Upcoming\&quot;:::5:::\n\n    TypeError: expect(...).toBeInTheDocument is not a function\n\n      256 |         exact: false,\n      257 |       }),\n    &gt; 258 |     ).toBeInTheDocument()\n          |       ^\n      259 |   })\n      260 |\n      261 |   it(&#x27;:::RJSCPPPIOZ_TEST_6:::When the HTTP GET request is successful, then the page should consist of an HTML search input element:::5:::&#x27;, async () =&gt; {\n\n      at Object.&lt;anonymous&gt; (src/__tests__/App.js:258:7)\n\n  ● :::RJSCPPPIOZ_TEST_SUITE_1:::Home Route tests › :::RJSCPPPIOZ_TEST_6:::When the HTTP GET request is successful, then the page should consist of an HTML search input element:::5:::\n\n    TypeError: expect(...).toBeInTheDocument is not a function\n\n      277 |     renderWithBrowserRouter(&lt;App /&gt;)\n      278 |     const searchEl = await screen.findByRole(&#x27;textbox&#x27;)\n    &gt; 279 |     expect(searchEl).toBeInTheDocument()\n          |                      ^\n      280 |   })\n      281 |\n      282 |   it(&#x27;:::RJSCPPPIOZ_TEST_7:::When the HTTP GET request is successful, then the page should consist of an HTML button element with text content as \&quot;Search\&quot;:::5:::&#x27;, async () =&gt; {\n\n      at Object.&lt;anonymous&gt; (src/__tests__/App.js:279:22)\n\n  ● :::RJSCPPPIOZ_TEST_SUITE_1:::Home Route tests › :::RJSCPPPIOZ_TEST_7:::When the HTTP GET request is successful, then the page should consist of an HTML button element with text content as \&quot;Search\&quot;:::5:::\n\n    TypeError: expect(...).toBeInTheDocument is not a function\n\n      298 |     renderWithBrowserRouter(&lt;App /&gt;)\n      299 |     const buttonEls = screen.getByRole(&#x27;button&#x27;, {name: /Search/i})\n    &gt; 300 |     expect(buttonEls).toBeInTheDocument()\n          |                       ^\n      301 |   })\n      302 |\n      303 |   it(&#x27;:::RJSCPPPIOZ_TEST_8:::When the HTTP GET request is successful and the active page is \&quot;Popular\&quot;, then the page should consist of an HTML image element with src as the value of the key \&quot;poster_path\&quot; received from the response within \&quot;results\&quot; list:::5:::&#x27;, async () =&gt; {\n\n      at Object.&lt;anonymous&gt; (src/__tests__/App.js:300:23)\n\n  ● :::RJSCPPPIOZ_TEST_SUITE_1:::Home Route tests › :::RJSCPPPIOZ_TEST_9:::When the HTTP GET request is successful and the active page is \&quot;Popular\&quot;, then the page should consist of an HTML element with text content as \&quot;title\&quot; received from the response within \&quot;results\&quot; list:::5:::\n\n    TypeError: expect(...).toBeInTheDocument is not a function\n\n      360 |         },\n      361 |       ),\n    &gt; 362 |     ).toBeInTheDocument()\n          |       ^\n      363 |\n      364 |     for (let i = 0; i &lt; 6; i += 1) {\n      365 |       const paragraphEl = screen.getByText(\n\n      at Object.&lt;anonymous&gt; (src/__tests__/App.js:362:7)\n\n  ● :::RJSCPPPIOZ_TEST_SUITE_1:::Home Route tests › :::RJSCPPPIOZ_TEST_10:::When the HTTP GET request is successful and the active page is \&quot;Popular\&quot;, then the page should consist of an HTML element with text content as value of the key \&quot;vote_average\&quot; received from the response within \&quot;results\&quot; list:::5:::\n\n    TypeError: expect(...).toBeInTheDocument is not a function\n\n      398 |         },\n      399 |       ),\n    &gt; 400 |     ).toBeInTheDocument()\n          |       ^\n      401 |\n      402 |     expect(\n      403 |       await screen.findByText(\n\n      at Object.&lt;anonymous&gt; (src/__tests__/App.js:400:7)\n\n  ● :::RJSCPPPIOZ_TEST_SUITE_1:::Home Route tests › :::RJSCPPPIOZ_TEST_12:::When the HTTP GET request is successful and the active page is \&quot;Popular\&quot;, then the page should consist of an HTML button element with text content as \&quot;Prev\&quot;:::15:::\n\n    TypeError: expect(...).toBeInTheDocument is not a function\n\n      461 |     })\n      462 |\n    &gt; 463 |     expect(PrevButton).toBeInTheDocument()\n          |                        ^\n      464 |     expect(NextButton).toBeInTheDocument()\n      465 |   })\n      466 |   it(&#x27;:::RJSCPPPIOZ_TEST_13:::When the HTTP GET request is successful and the active page is \&quot;Popular\&quot;, then the page should consist of an HTML button element with text content as \&quot;Next\&quot;:::15:::&#x27;, async () =&gt; {\n\n      at Object.&lt;anonymous&gt; (src/__tests__/App.js:463:24)\n\n  ● :::RJSCPPPIOZ_TEST_SUITE_1:::Home Route tests › :::RJSCPPPIOZ_TEST_13:::When the HTTP GET request is successful and the active page is \&quot;Popular\&quot;, then the page should consist of an HTML button element with text content as \&quot;Next\&quot;:::15:::\n\n    TestingLibraryElementError: Unable to find an accessible element with the role \&quot;button\&quot; and name `/Next/i`\n\n    Here are the accessible roles:\n\n      navigation:\n\n      Name \&quot;\&quot;:\n      \u001b[36m&lt;nav\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;navbar\&quot;\u001b[39m\n      \u001b[36m/&gt;\u001b[39m\n\n      --------------------------------------------------\n      heading:\n\n      Name \&quot;movieDB\&quot;:\n      \u001b[36m&lt;h1\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;logo-title\&quot;\u001b[39m\n      \u001b[36m/&gt;\u001b[39m\n\n      --------------------------------------------------\n      textbox:\n\n      Name \&quot;\&quot;:\n      \u001b[36m&lt;input\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;search-input\&quot;\u001b[39m\n        \u001b[33mplaceholder\u001b[39m=\u001b[32m\&quot;Search movie...\&quot;\u001b[39m\n        \u001b[33mtype\u001b[39m=\u001b[32m\&quot;text\&quot;\u001b[39m\n        \u001b[33mvalue\u001b[39m=\u001b[32m\&quot;\&quot;\u001b[39m\n      \u001b[36m/&gt;\u001b[39m\n\n      --------------------------------------------------\n      button:\n\n      Name \&quot;Search\&quot;:\n      \u001b[36m&lt;button\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;search-btn\&quot;\u001b[39m\n        \u001b[33mtype\u001b[39m=\u001b[32m\&quot;submit\&quot;\u001b[39m\n      \u001b[36m/&gt;\u001b[39m\n\n      --------------------------------------------------\n      list:\n\n      Name \&quot;\&quot;:\n      \u001b[36m&lt;ul\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-menu\&quot;\u001b[39m\n      \u001b[36m/&gt;\u001b[39m\n\n      --------------------------------------------------\n      listitem:\n\n      Name \&quot;\&quot;:\n      \u001b[36m&lt;li\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-item\&quot;\u001b[39m\n      \u001b[36m/&gt;\u001b[39m\n\n      Name \&quot;\&quot;:\n      \u001b[36m&lt;li\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-item\&quot;\u001b[39m\n      \u001b[36m/&gt;\u001b[39m\n\n      Name \&quot;\&quot;:\n      \u001b[36m&lt;li\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-item\&quot;\u001b[39m\n      \u001b[36m/&gt;\u001b[39m\n\n      --------------------------------------------------\n      link:\n\n      Name \&quot;Popular\&quot;:\n      \u001b[36m&lt;a\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-link\&quot;\u001b[39m\n        \u001b[33mhref\u001b[39m=\u001b[32m\&quot;/\&quot;\u001b[39m\n      \u001b[36m/&gt;\u001b[39m\n\n      Name \&quot;Top Rated\&quot;:\n      \u001b[36m&lt;a\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-link\&quot;\u001b[39m\n        \u001b[33mhref\u001b[39m=\u001b[32m\&quot;/top-rated\&quot;\u001b[39m\n      \u001b[36m/&gt;\u001b[39m\n\n      Name \&quot;Upcoming\&quot;:\n      \u001b[36m&lt;a\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-link\&quot;\u001b[39m\n        \u001b[33mhref\u001b[39m=\u001b[32m\&quot;/upcoming\&quot;\u001b[39m\n      \u001b[36m/&gt;\u001b[39m\n\n      --------------------------------------------------\n\n    Ignored nodes: comments, script, style\n    \u001b[36m&lt;body&gt;\u001b[39m\n      \u001b[36m&lt;div&gt;\u001b[39m\n        \u001b[36m&lt;div\u001b[39m\n          \u001b[33mclass\u001b[39m=\u001b[32m\&quot;app-container\&quot;\u001b[39m\n        \u001b[36m&gt;\u001b[39m\n          \u001b[36m&lt;nav\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\&quot;navbar\&quot;\u001b[39m\n          \u001b[36m&gt;\u001b[39m\n            \u001b[36m&lt;h1\u001b[39m\n              \u001b[33mclass\u001b[39m=\u001b[32m\&quot;logo-title\&quot;\u001b[39m\n            \u001b[36m&gt;\u001b[39m\n              \u001b[0mmovieDB\u001b[0m\n            \u001b[36m&lt;/h1&gt;\u001b[39m\n            \u001b[36m&lt;form\u001b[39m\n              \u001b[33mclass\u001b[39m=\u001b[32m\&quot;search-form\&quot;\u001b[39m\n            \u001b[36m&gt;\u001b[39m\n              \u001b[36m&lt;input\u001b[39m\n                \u001b[33mclass\u001b[39m=\u001b[32m\&quot;search-input\&quot;\u001b[39m\n                \u001b[33mplaceholder\u001b[39m=\u001b[32m\&quot;Search movie...\&quot;\u001b[39m\n                \u001b[33mtype\u001b[39m=\u001b[32m\&quot;text\&quot;\u001b[39m\n                \u001b[33mvalue\u001b[39m=\u001b[32m\&quot;\&quot;\u001b[39m\n              \u001b[36m/&gt;\u001b[39m\n              \u001b[36m&lt;button\u001b[39m\n                \u001b[33mclass\u001b[39m=\u001b[32m\&quot;search-btn\&quot;\u001b[39m\n                \u001b[33mtype\u001b[39m=\u001b[32m\&quot;submit\&quot;\u001b[39m\n              \u001b[36m&gt;\u001b[39m\n                \u001b[0mSearch\u001b[0m\n              \u001b[36m&lt;/button&gt;\u001b[39m\n            \u001b[36m&lt;/form&gt;\u001b[39m\n            \u001b[36m&lt;ul\u001b[39m\n              \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-menu\&quot;\u001b[39m\n            \u001b[36m&gt;\u001b[39m\n              \u001b[36m&lt;li\u001b[39m\n                \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-item\&quot;\u001b[39m\n              \u001b[36m&gt;\u001b[39m\n                \u001b[36m&lt;a\u001b[39m\n                  \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-link\&quot;\u001b[39m\n                  \u001b[33mhref\u001b[39m=\u001b[32m\&quot;/\&quot;\u001b[39m\n                \u001b[36m&gt;\u001b[39m\n                  \u001b[0mPopular\u001b[0m\n                \u001b[36m&lt;/a&gt;\u001b[39m\n              \u001b[36m&lt;/li&gt;\u001b[39m\n              \u001b[36m&lt;li\u001b[39m\n                \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-item\&quot;\u001b[39m\n              \u001b[36m&gt;\u001b[39m\n                \u001b[36m&lt;a\u001b[39m\n                  \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-link\&quot;\u001b[39m\n                  \u001b[33mhref\u001b[39m=\u001b[32m\&quot;/top-rated\&quot;\u001b[39m\n                \u001b[36m&gt;\u001b[39m\n                  \u001b[0mTop Rated\u001b[0m\n                \u001b[36m&lt;/a&gt;\u001b[39m\n              \u001b[36m&lt;/li&gt;\u001b[39m\n              \u001b[36m&lt;li\u001b[39m\n                \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-item\&quot;\u001b[39m\n              \u001b[36m&gt;\u001b[39m\n                \u001b[36m&lt;a\u001b[39m\n                  \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-link\&quot;\u001b[39m\n                  \u001b[33mhref\u001b[39m=\u001b[32m\&quot;/upcoming\&quot;\u001b[39m\n                \u001b[36m&gt;\u001b[39m\n                  \u001b[0mUpcoming\u001b[0m\n                \u001b[36m&lt;/a&gt;\u001b[39m\n              \u001b[36m&lt;/li&gt;\u001b[39m\n            \u001b[36m&lt;/ul&gt;\u001b[39m\n          \u001b[36m&lt;/nav&gt;\u001b[39m\n          \u001b[36m&lt;div\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\&quot;page-container\&quot;\u001b[39m\n          \u001b[36m&gt;\u001b[39m\n            \u001b[36m&lt;div\u001b[39m\n              \u001b[33mclass\u001b[39m=\u001b[32m\&quot;loader-container\&quot;\u001b[39m\n            \u001b[36m&gt;\u001b[39m\n              \u001b[36m&lt;div\u001b[39m\n                \u001b[33maria-busy\u001b[39m=\u001b[32m\&quot;true\&quot;\u001b[39m\n                \u001b[33mclass\u001b[39m=\u001b[32m\&quot;\&quot;\u001b[39m\n              \u001b[36m&gt;\u001b[39m\n                \u001b[36m&lt;svg\u001b[39m\n                  \u001b[33maria-label\u001b[39m=\u001b[32m\&quot;audio-loading\&quot;\u001b[39m\n                  \u001b[33mheight\u001b[39m=\u001b[32m\&quot;50\&quot;\u001b[39m\n                  \u001b[33mviewBox\u001b[39m=\u001b[32m\&quot;0 0 38 38\&quot;\u001b[39m\n                  \u001b[33mwidth\u001b[39m=\u001b[32m\&quot;50\&quot;\u001b[39m\n                  \u001b[33mxmlns\u001b[39m=\u001b[32m\&quot;http://www.w3.org/2000/svg\&quot;\u001b[39m\n                \u001b[36m&gt;\u001b[39m\n                  \u001b[36m&lt;defs&gt;\u001b[39m\n                    \u001b[36m&lt;lineargradient\u001b[39m\n                      \u001b[33mid\u001b[39m=\u001b[32m\&quot;a\&quot;\u001b[39m\n                      \u001b[33mx1\u001b[39m=\u001b[32m\&quot;8.042%\&quot;\u001b[39m\n                      \u001b[33mx2\u001b[39m=\u001b[32m\&quot;65.682%\&quot;\u001b[39m\n                      \u001b[33my1\u001b[39m=\u001b[32m\&quot;0%\&quot;\u001b[39m\n                      \u001b[33my2\u001b[39m=\u001b[32m\&quot;23.865%\&quot;\u001b[39m\n                    \u001b[36m&gt;\u001b[39m\n                      \u001b[36m&lt;stop\u001b[39m\n                        \u001b[33moffset\u001b[39m=\u001b[32m\&quot;0%\&quot;\u001b[39m\n                        \u001b[33mstop-color\u001b[39m=\u001b[32m\&quot;#03b8e5\&quot;\u001b[39m\n                        \u001b[33mstop-opacity\u001b[39m=\u001b[32m\&quot;0\&quot;\u001b[39m\n                      \u001b[36m/&gt;\u001b[39m\n                      \u001b[36m&lt;stop\u001b[39m\n                        \u001b[33moffset\u001b[39m=\u001b[32m\&quot;63.146%\&quot;\u001b[39m\n                        \u001b[33mstop-color\u001b[39m=\u001b[32m\&quot;#03b8e5\&quot;\u001b[39m\n                        \u001b[33mstop-opacity\u001b[39m=\u001b[32m\&quot;.631\&quot;\u001b[39m\n                      \u001b[36m/&gt;\u001b[39m\n                      \u001b[36m&lt;stop\u001b[39m\n                        \u001b[33moffset\u001b[39m=\u001b[32m\&quot;100%\&quot;\u001b[39m\n                        \u001b[33mstop-color\u001b[39m=\u001b[32m\&quot;#03b8e5\&quot;\u001b[39m\n                      \u001b[36m/&gt;\u001b[39m\n                    \u001b[36m&lt;/lineargradient&gt;\u001b[39m\n                  \u001b[36m&lt;/defs&gt;\u001b[39m\n                  \u001b[36m&lt;g\u001b[39m\n                    \u001b[33mfill\u001b[39m=\u001b[32m\&quot;none\&quot;\u001b[39m\n                    \u001b[33mfill-rule\u001b[39m=\u001b[32m\&quot;evenodd\&quot;\u001b[39m\n                  \u001b[36m&gt;\u001b[39m\n                    \u001b[36m&lt;g\u001b[39m\n                      \u001b[33mtransform\u001b[39m=\u001b[32m\&quot;translate(1 1)\&quot;\u001b[39m\n                    \u001b[36m&gt;\u001b[39m\n                      \u001b[36m&lt;path\u001b[39m\n                        \u001b[33md\u001b[39m=\u001b[32m\&quot;M36 18c0-9.94-8.06-18-18-18\&quot;\u001b[39m\n                        \u001b[33mid\u001b[39m=\u001b[32m\&quot;Oval-2\&quot;\u001b[39m\n                        \u001b[33mstroke\u001b[39m=\u001b[32m\&quot;#03b8e5\&quot;\u001b[39m\n                        \u001b[33mstroke-width\u001b[39m=\u001b[32m\&quot;2\&quot;\u001b[39m\n                      \u001b[36m&gt;\u001b[39m\n                        \u001b[36m&lt;animatetransform\u001b[39m\n                          \u001b[33mattributeName\u001b[39m=\u001b[32m\&quot;transform\&quot;\u001b[39m\n                          \u001b[33mdur\u001b[39m=\u001b[32m\&quot;0.9s\&quot;\u001b[39m\n                          \u001b[33mfrom\u001b[39m=\u001b[32m\&quot;0 18 18\&quot;\u001b[39m\n                          \u001b[33mrepeatCount\u001b[39m=\u001b[32m\&quot;indefinite\&quot;\u001b[39m\n                          \u001b[33mto\u001b[39m=\u001b[32m\&quot;360 18 18\&quot;\u001b[39m\n                          \u001b[33mtype\u001b[39m=\u001b[32m\&quot;rotate\&quot;\u001b[39m\n                        \u001b[36m/&gt;\u001b[39m\n                      \u001b[36m&lt;/path&gt;\u001b[39m\n                      \u001b[36m&lt;circle\u001b[39m\n                        \u001b[33mcx\u001b[39m=\u001b[32m\&quot;36\&quot;\u001b[39m\n                        \u001b[33mcy\u001b[39m=\u001b[32m\&quot;18\&quot;\u001b[39m\n                        \u001b[33mfill\u001b[39m=\u001b[32m\&quot;#fff\&quot;\u001b[39m\n                        \u001b[33mr\u001b[39m=\u001b[32m\&quot;1\&quot;\u001b[39m\n                      \u001b[36m&gt;\u001b[39m\n                        \u001b[36m&lt;animatetransform\u001b[39m\n                          \u001b[33mattributeName\u001b[39m=\u001b[32m\&quot;transform\&quot;\u001b[39m\n                          \u001b[33mdur\u001b[39m=\u001b[32m\&quot;0.9s\&quot;\u001b[39m\n                          \u001b[33mfrom\u001b[39m=\u001b[32m\&quot;0 18 18\&quot;\u001b[39m\n                          \u001b[33mrepeatCount\u001b[39m=\u001b[32m\&quot;indefinite\&quot;\u001b[39m\n                          \u001b[33mto\u001b[39m=\u001b[32m\&quot;360 18 18\&quot;\u001b[39m\n                          \u001b[33mtype\u001b[39m=\u001b[32m\&quot;rotate\&quot;\u001b[39m\n                        \u001b[36m/&gt;\u001b[39m\n                      \u001b[36m&lt;/circle&gt;\u001b[39m\n                    \u001b[36m&lt;/g&gt;\u001b[39m\n                  \u001b[36m&lt;/g&gt;\u001b[39m\n                \u001b[36m&lt;/svg&gt;\u001b[39m\n              \u001b[36m&lt;/div&gt;\u001b[39m\n            \u001b[36m&lt;/div&gt;\u001b[39m\n          \u001b[36m&lt;/div&gt;\u001b[39m\n        \u001b[36m&lt;/div&gt;\u001b[39m\n      \u001b[36m&lt;/div&gt;\u001b[39m\n    \u001b[36m&lt;/body&gt;\u001b[39m\n\n      481 |     renderWithBrowserRouter(&lt;App /&gt;)\n      482 |\n    &gt; 483 |     const NextButton = screen.getByRole(&#x27;button&#x27;, {\n          |                               ^\n      484 |       name: /Next/i,\n      485 |       exact: false,\n      486 |     })\n\n      at Object.getElementError (node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/config.js:37:19)\n      at node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/query-helpers.js:76:38\n      at node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/query-helpers.js:52:17\n      at getByRole (node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/query-helpers.js:95:19)\n      at Object.&lt;anonymous&gt; (src/__tests__/App.js:483:31)\n\n  ● :::RJSCPPPIOZ_TEST_SUITE_1:::Home Route tests › :::RJSCPPPIOZ_TEST_14:::When the HTTP GET request is successful and the active page is \&quot;Popular\&quot;, then the page should consist of an HTML paragraph element with text content as \&quot;1\&quot; representing the page number:::15:::\n\n    TypeError: expect(...).toBeInTheDocument is not a function\n\n      508 |     const pageNumber = await screen.findByText(&#x27;1&#x27;)\n      509 |\n    &gt; 510 |     expect(pageNumber).toBeInTheDocument()\n          |                        ^\n      511 |   })\n      512 |\n      513 |   it(&#x27;:::RJSCPPPIOZ_TEST_15:::When the HTTP GET request is successful and the active page is \&quot;Popular\&quot;, and the Next button is clicked, an HTTP GET request should be made with the next page number as the value to query parameter \&quot;page\&quot;:::15:::&#x27;, async () =&gt; {\n\n      at Object.&lt;anonymous&gt; (src/__tests__/App.js:510:24)\n\n  ● :::RJSCPPPIOZ_TEST_SUITE_1:::Home Route tests › :::RJSCPPPIOZ_TEST_15:::When the HTTP GET request is successful and the active page is \&quot;Popular\&quot;, and the Next button is clicked, an HTTP GET request should be made with the next page number as the value to query parameter \&quot;page\&quot;:::15:::\n\n    TypeError: expect(...).toBeInTheDocument is not a function\n\n      532 |       exact: false,\n      533 |     })\n    &gt; 534 |     expect(NextButton).toBeInTheDocument()\n          |                        ^\n      535 |     userEvent.click(NextButton)\n      536 |\n      537 |     const pageNumber = await screen.findByText(&#x27;2&#x27;)\n\n      at Object.&lt;anonymous&gt; (src/__tests__/App.js:534:24)\n\n  ● :::RJSCPPPIOZ_TEST_SUITE_1:::Home Route tests › :::RJSCPPPIOZ_TEST_16:::When the HTTP GET request is successful and the active page is \&quot;Popular\&quot;, and the Prev button is clicked when the page number is \&quot;1\&quot;, an HTTP GET request should not be made:::15:::\n\n    TypeError: expect(...).toBeInTheDocument is not a function\n\n      556 |     renderWithBrowserRouter(&lt;App /&gt;)\n      557 |     const pageNumber = await screen.findByText(&#x27;1&#x27;)\n    &gt; 558 |     expect(pageNumber).toBeInTheDocument()\n          |                        ^\n      559 |\n      560 |     const PrevButton = await screen.findByRole(&#x27;button&#x27;, {\n      561 |       name: /Prev/i,\n\n      at Object.&lt;anonymous&gt; (src/__tests__/App.js:558:24)\n\n  ● :::RJSCPPPIOZ_TEST_SUITE_1:::Home Route tests › :::RJSCPPPIOZ_TEST_17:::When the HTTP GET request is successful and the active page is \&quot;Popular\&quot;, and the Prev button is clicked after clicking the Next button, an HTTP GET request should be made with the previous page number as the value to query parameter \&quot;page\&quot;:::15:::\n\n    TypeError: expect(...).toBeInTheDocument is not a function\n\n      585 |     renderWithBrowserRouter(&lt;App /&gt;)\n      586 |     const pageNumber = await screen.findByText(&#x27;1&#x27;)\n    &gt; 587 |     expect(pageNumber).toBeInTheDocument()\n          |                        ^\n      588 |     const NextButton = await screen.findByRole(&#x27;button&#x27;, {\n      589 |       name: /Next/i,\n      590 |       exact: false,\n\n      at Object.&lt;anonymous&gt; (src/__tests__/App.js:587:24)\n&quot;
+    },
+    {
+      &quot;leaks&quot;: false,
+      &quot;numFailingTests&quot;: 8,
+      &quot;numPassingTests&quot;: 3,
+      &quot;numPendingTests&quot;: 0,
+      &quot;numTodoTests&quot;: 0,
+      &quot;openHandles&quot;: [],
+      &quot;perfStats&quot;: {
+        &quot;end&quot;: 1787488709967,
+        &quot;runtime&quot;: 2789,
+        &quot;slow&quot;: false,
+        &quot;start&quot;: 1787488707178
+      },
+      &quot;skipped&quot;: false,
+      &quot;snapshot&quot;: {
+        &quot;added&quot;: 0,
+        &quot;fileDeleted&quot;: false,
+        &quot;matched&quot;: 0,
+        &quot;unchecked&quot;: 0,
+        &quot;uncheckedKeys&quot;: [],
+        &quot;unmatched&quot;: 0,
+        &quot;updated&quot;: 0
+      },
+      &quot;testFilePath&quot;: &quot;/tmp/RJSCPPF09Y/src/__tests__/TopRated.js&quot;,
+      &quot;testResults&quot;: [
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Top Rated Route tests&quot;
+          ],
+          &quot;duration&quot;: 117,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Top Rated Route testsWhen the Page is opened, an HTTP GET request should be made to the given \&quot;topRatedMoviesURL\&quot; to get the list of all top rated movies&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;When the Page is opened, an HTTP GET request should be made to the given \&quot;topRatedMoviesURL\&quot; to get the list of all top rated movies&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_19&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Top Rated Route tests&quot;
+          ],
+          &quot;duration&quot;: 196,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Top Rated Route testsWhen the HTTP GET request is successful and the active page is \&quot;Top Rated\&quot;, then the page should consist of an HTML image element with src as the value of the key \&quot;poster_path\&quot; received from the response within \&quot;results\&quot; list&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful and the active page is \&quot;Top Rated\&quot;, then the page should consist of an HTML image element with src as the value of the key \&quot;poster_path\&quot; received from the response within \&quot;results\&quot; list&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_20&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Top Rated Route tests&quot;
+          ],
+          &quot;duration&quot;: 185,
+          &quot;failureDetails&quot;: [
+            {}
+          ],
+          &quot;failureMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function\n    at Object.&lt;anonymous&gt; (/tmp/RJSCPPF09Y/src/__tests__/TopRated.js:225:7)\n    at _callCircusTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:212:5)\n    at _runTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:149:3)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:63:9)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:57:9)\n    at run (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:25:3)\n    at runAndTransformResultsToJestFormat (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:176:21)\n    at jestAdapter (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:109:19)\n    at runTestInternal (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:380:16)\n    at runTest (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:472:34)&quot;
+          ],
+          &quot;fullName&quot;: &quot;Top Rated Route testsWhen the HTTP GET request is successful and the active page is \&quot;Top Rated\&quot;, then the page should consist of an HTML element with text content as \&quot;title\&quot; received from the response within \&quot;results\&quot; list&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;failed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful and the active page is \&quot;Top Rated\&quot;, then the page should consist of an HTML element with text content as \&quot;title\&quot; received from the response within \&quot;results\&quot; list&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_21&quot;,
+          &quot;errorMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function&quot;
+          ]
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Top Rated Route tests&quot;
+          ],
+          &quot;duration&quot;: 103,
+          &quot;failureDetails&quot;: [
+            {}
+          ],
+          &quot;failureMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function\n    at Object.&lt;anonymous&gt; (/tmp/RJSCPPF09Y/src/__tests__/TopRated.js:263:7)\n    at _callCircusTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:212:5)\n    at _runTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:149:3)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:63:9)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:57:9)\n    at run (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:25:3)\n    at runAndTransformResultsToJestFormat (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:176:21)\n    at jestAdapter (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:109:19)\n    at runTestInternal (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:380:16)\n    at runTest (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:472:34)&quot;
+          ],
+          &quot;fullName&quot;: &quot;Top Rated Route testsWhen the HTTP GET request is successful and the active page is \&quot;Top Rated\&quot;, then the page should consist of an HTML element with text content as value of the key \&quot;vote_average\&quot; received from the response within \&quot;results\&quot; list&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;failed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful and the active page is \&quot;Top Rated\&quot;, then the page should consist of an HTML element with text content as value of the key \&quot;vote_average\&quot; received from the response within \&quot;results\&quot; list&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_22&quot;,
+          &quot;errorMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function&quot;
+          ]
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Top Rated Route tests&quot;
+          ],
+          &quot;duration&quot;: 156,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Top Rated Route testsWhen the HTTP GET request is successful and the active page is \&quot;Top Rated\&quot;, then the page should consist of an HTML button element with text content as \&quot;View Details\&quot;&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful and the active page is \&quot;Top Rated\&quot;, then the page should consist of an HTML button element with text content as \&quot;View Details\&quot;&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_23&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Top Rated Route tests&quot;
+          ],
+          &quot;duration&quot;: 120,
+          &quot;failureDetails&quot;: [
+            {}
+          ],
+          &quot;failureMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function\n    at Object.&lt;anonymous&gt; (/tmp/RJSCPPF09Y/src/__tests__/TopRated.js:326:24)\n    at _callCircusTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:212:5)\n    at _runTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:149:3)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:63:9)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:57:9)\n    at run (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:25:3)\n    at runAndTransformResultsToJestFormat (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:176:21)\n    at jestAdapter (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:109:19)\n    at runTestInternal (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:380:16)\n    at runTest (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:472:34)&quot;
+          ],
+          &quot;fullName&quot;: &quot;Top Rated Route testsWhen the HTTP GET request is successful and the active page is \&quot;Top Rated\&quot;, then the page should consist of an HTML button element with text content as \&quot;Prev\&quot;&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;failed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful and the active page is \&quot;Top Rated\&quot;, then the page should consist of an HTML button element with text content as \&quot;Prev\&quot;&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_24&quot;,
+          &quot;errorMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function&quot;
+          ]
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Top Rated Route tests&quot;
+          ],
+          &quot;duration&quot;: 409,
+          &quot;failureDetails&quot;: [
+            {
+              &quot;name&quot;: &quot;TestingLibraryElementError&quot;
+            }
+          ],
+          &quot;failureMessages&quot;: [
+            &quot;TestingLibraryElementError: Unable to find an accessible element with the role \&quot;button\&quot; and name `/Next/i`\n\nHere are the accessible roles:\n\n  navigation:\n\n  Name \&quot;\&quot;:\n  \u001b[36m&lt;nav\u001b[39m\n    \u001b[33mclass\u001b[39m=\u001b[32m\&quot;navbar\&quot;\u001b[39m\n  \u001b[36m/&gt;\u001b[39m\n\n  --------------------------------------------------\n  heading:\n\n  Name \&quot;movieDB\&quot;:\n  \u001b[36m&lt;h1\u001b[39m\n    \u001b[33mclass\u001b[39m=\u001b[32m\&quot;logo-title\&quot;\u001b[39m\n  \u001b[36m/&gt;\u001b[39m\n\n  --------------------------------------------------\n  textbox:\n\n  Name \&quot;\&quot;:\n  \u001b[36m&lt;input\u001b[39m\n    \u001b[33mclass\u001b[39m=\u001b[32m\&quot;search-input\&quot;\u001b[39m\n    \u001b[33mplaceholder\u001b[39m=\u001b[32m\&quot;Search movie...\&quot;\u001b[39m\n    \u001b[33mtype\u001b[39m=\u001b[32m\&quot;text\&quot;\u001b[39m\n    \u001b[33mvalue\u001b[39m=\u001b[32m\&quot;\&quot;\u001b[39m\n  \u001b[36m/&gt;\u001b[39m\n\n  --------------------------------------------------\n  button:\n\n  Name \&quot;Search\&quot;:\n  \u001b[36m&lt;button\u001b[39m\n    \u001b[33mclass\u001b[39m=\u001b[32m\&quot;search-btn\&quot;\u001b[39m\n    \u001b[33mtype\u001b[39m=\u001b[32m\&quot;submit\&quot;\u001b[39m\n  \u001b[36m/&gt;\u001b[39m\n\n  --------------------------------------------------\n  list:\n\n  Name \&quot;\&quot;:\n  \u001b[36m&lt;ul\u001b[39m\n    \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-menu\&quot;\u001b[39m\n  \u001b[36m/&gt;\u001b[39m\n\n  --------------------------------------------------\n  listitem:\n\n  Name \&quot;\&quot;:\n  \u001b[36m&lt;li\u001b[39m\n    \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-item\&quot;\u001b[39m\n  \u001b[36m/&gt;\u001b[39m\n\n  Name \&quot;\&quot;:\n  \u001b[36m&lt;li\u001b[39m\n    \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-item\&quot;\u001b[39m\n  \u001b[36m/&gt;\u001b[39m\n\n  Name \&quot;\&quot;:\n  \u001b[36m&lt;li\u001b[39m\n    \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-item\&quot;\u001b[39m\n  \u001b[36m/&gt;\u001b[39m\n\n  --------------------------------------------------\n  link:\n\n  Name \&quot;Popular\&quot;:\n  \u001b[36m&lt;a\u001b[39m\n    \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-link\&quot;\u001b[39m\n    \u001b[33mhref\u001b[39m=\u001b[32m\&quot;/\&quot;\u001b[39m\n  \u001b[36m/&gt;\u001b[39m\n\n  Name \&quot;Top Rated\&quot;:\n  \u001b[36m&lt;a\u001b[39m\n    \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-link\&quot;\u001b[39m\n    \u001b[33mhref\u001b[39m=\u001b[32m\&quot;/top-rated\&quot;\u001b[39m\n  \u001b[36m/&gt;\u001b[39m\n\n  Name \&quot;Upcoming\&quot;:\n  \u001b[36m&lt;a\u001b[39m\n    \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-link\&quot;\u001b[39m\n    \u001b[33mhref\u001b[39m=\u001b[32m\&quot;/upcoming\&quot;\u001b[39m\n  \u001b[36m/&gt;\u001b[39m\n\n  --------------------------------------------------\n\nIgnored nodes: comments, script, style\n\u001b[36m&lt;body&gt;\u001b[39m\n  \u001b[36m&lt;div&gt;\u001b[39m\n    \u001b[36m&lt;div\u001b[39m\n      \u001b[33mclass\u001b[39m=\u001b[32m\&quot;app-container\&quot;\u001b[39m\n    \u001b[36m&gt;\u001b[39m\n      \u001b[36m&lt;nav\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;navbar\&quot;\u001b[39m\n      \u001b[36m&gt;\u001b[39m\n        \u001b[36m&lt;h1\u001b[39m\n          \u001b[33mclass\u001b[39m=\u001b[32m\&quot;logo-title\&quot;\u001b[39m\n        \u001b[36m&gt;\u001b[39m\n          \u001b[0mmovieDB\u001b[0m\n        \u001b[36m&lt;/h1&gt;\u001b[39m\n        \u001b[36m&lt;form\u001b[39m\n          \u001b[33mclass\u001b[39m=\u001b[32m\&quot;search-form\&quot;\u001b[39m\n        \u001b[36m&gt;\u001b[39m\n          \u001b[36m&lt;input\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\&quot;search-input\&quot;\u001b[39m\n            \u001b[33mplaceholder\u001b[39m=\u001b[32m\&quot;Search movie...\&quot;\u001b[39m\n            \u001b[33mtype\u001b[39m=\u001b[32m\&quot;text\&quot;\u001b[39m\n            \u001b[33mvalue\u001b[39m=\u001b[32m\&quot;\&quot;\u001b[39m\n          \u001b[36m/&gt;\u001b[39m\n          \u001b[36m&lt;button\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\&quot;search-btn\&quot;\u001b[39m\n            \u001b[33mtype\u001b[39m=\u001b[32m\&quot;submit\&quot;\u001b[39m\n          \u001b[36m&gt;\u001b[39m\n            \u001b[0mSearch\u001b[0m\n          \u001b[36m&lt;/button&gt;\u001b[39m\n        \u001b[36m&lt;/form&gt;\u001b[39m\n        \u001b[36m&lt;ul\u001b[39m\n          \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-menu\&quot;\u001b[39m\n        \u001b[36m&gt;\u001b[39m\n          \u001b[36m&lt;li\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-item\&quot;\u001b[39m\n          \u001b[36m&gt;\u001b[39m\n            \u001b[36m&lt;a\u001b[39m\n              \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-link\&quot;\u001b[39m\n              \u001b[33mhref\u001b[39m=\u001b[32m\&quot;/\&quot;\u001b[39m\n            \u001b[36m&gt;\u001b[39m\n              \u001b[0mPopular\u001b[0m\n            \u001b[36m&lt;/a&gt;\u001b[39m\n          \u001b[36m&lt;/li&gt;\u001b[39m\n          \u001b[36m&lt;li\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-item\&quot;\u001b[39m\n          \u001b[36m&gt;\u001b[39m\n            \u001b[36m&lt;a\u001b[39m\n              \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-link\&quot;\u001b[39m\n              \u001b[33mhref\u001b[39m=\u001b[32m\&quot;/top-rated\&quot;\u001b[39m\n            \u001b[36m&gt;\u001b[39m\n              \u001b[0mTop Rated\u001b[0m\n            \u001b[36m&lt;/a&gt;\u001b[39m\n          \u001b[36m&lt;/li&gt;\u001b[39m\n          \u001b[36m&lt;li\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-item\&quot;\u001b[39m\n          \u001b[36m&gt;\u001b[39m\n            \u001b[36m&lt;a\u001b[39m\n              \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-link\&quot;\u001b[39m\n              \u001b[33mhref\u001b[39m=\u001b[32m\&quot;/upcoming\&quot;\u001b[39m\n            \u001b[36m&gt;\u001b[39m\n              \u001b[0mUpcoming\u001b[0m\n            \u001b[36m&lt;/a&gt;\u001b[39m\n          \u001b[36m&lt;/li&gt;\u001b[39m\n        \u001b[36m&lt;/ul&gt;\u001b[39m\n      \u001b[36m&lt;/nav&gt;\u001b[39m\n      \u001b[36m&lt;div\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;page-container\&quot;\u001b[39m\n      \u001b[36m&gt;\u001b[39m\n        \u001b[36m&lt;div\u001b[39m\n          \u001b[33mclass\u001b[39m=\u001b[32m\&quot;loader-container\&quot;\u001b[39m\n        \u001b[36m&gt;\u001b[39m\n          \u001b[36m&lt;div\u001b[39m\n            \u001b[33maria-busy\u001b[39m=\u001b[32m\&quot;true\&quot;\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\&quot;\&quot;\u001b[39m\n          \u001b[36m&gt;\u001b[39m\n            \u001b[36m&lt;svg\u001b[39m\n              \u001b[33maria-label\u001b[39m=\u001b[32m\&quot;audio-loading\&quot;\u001b[39m\n              \u001b[33mheight\u001b[39m=\u001b[32m\&quot;50\&quot;\u001b[39m\n              \u001b[33mviewBox\u001b[39m=\u001b[32m\&quot;0 0 38 38\&quot;\u001b[39m\n              \u001b[33mwidth\u001b[39m=\u001b[32m\&quot;50\&quot;\u001b[39m\n              \u001b[33mxmlns\u001b[39m=\u001b[32m\&quot;http://www.w3.org/2000/svg\&quot;\u001b[39m\n            \u001b[36m&gt;\u001b[39m\n              \u001b[36m&lt;defs&gt;\u001b[39m\n                \u001b[36m&lt;lineargradient\u001b[39m\n                  \u001b[33mid\u001b[39m=\u001b[32m\&quot;a\&quot;\u001b[39m\n                  \u001b[33mx1\u001b[39m=\u001b[32m\&quot;8.042%\&quot;\u001b[39m\n                  \u001b[33mx2\u001b[39m=\u001b[32m\&quot;65.682%\&quot;\u001b[39m\n                  \u001b[33my1\u001b[39m=\u001b[32m\&quot;0%\&quot;\u001b[39m\n                  \u001b[33my2\u001b[39m=\u001b[32m\&quot;23.865%\&quot;\u001b[39m\n                \u001b[36m&gt;\u001b[39m\n                  \u001b[36m&lt;stop\u001b[39m\n                    \u001b[33moffset\u001b[39m=\u001b[32m\&quot;0%\&quot;\u001b[39m\n                    \u001b[33mstop-color\u001b[39m=\u001b[32m\&quot;#03b8e5\&quot;\u001b[39m\n                    \u001b[33mstop-opacity\u001b[39m=\u001b[32m\&quot;0\&quot;\u001b[39m\n                  \u001b[36m/&gt;\u001b[39m\n                  \u001b[36m&lt;stop\u001b[39m\n                    \u001b[33moffset\u001b[39m=\u001b[32m\&quot;63.146%\&quot;\u001b[39m\n                    \u001b[33mstop-color\u001b[39m=\u001b[32m\&quot;#03b8e5\&quot;\u001b[39m\n                    \u001b[33mstop-opacity\u001b[39m=\u001b[32m\&quot;.631\&quot;\u001b[39m\n                  \u001b[36m/&gt;\u001b[39m\n                  \u001b[36m&lt;stop\u001b[39m\n                    \u001b[33moffset\u001b[39m=\u001b[32m\&quot;100%\&quot;\u001b[39m\n                    \u001b[33mstop-color\u001b[39m=\u001b[32m\&quot;#03b8e5\&quot;\u001b[39m\n                  \u001b[36m/&gt;\u001b[39m\n                \u001b[36m&lt;/lineargradient&gt;\u001b[39m\n              \u001b[36m&lt;/defs&gt;\u001b[39m\n              \u001b[36m&lt;g\u001b[39m\n                \u001b[33mfill\u001b[39m=\u001b[32m\&quot;none\&quot;\u001b[39m\n                \u001b[33mfill-rule\u001b[39m=\u001b[32m\&quot;evenodd\&quot;\u001b[39m\n              \u001b[36m&gt;\u001b[39m\n                \u001b[36m&lt;g\u001b[39m\n                  \u001b[33mtransform\u001b[39m=\u001b[32m\&quot;translate(1 1)\&quot;\u001b[39m\n                \u001b[36m&gt;\u001b[39m\n                  \u001b[36m&lt;path\u001b[39m\n                    \u001b[33md\u001b[39m=\u001b[32m\&quot;M36 18c0-9.94-8.06-18-18-18\&quot;\u001b[39m\n                    \u001b[33mid\u001b[39m=\u001b[32m\&quot;Oval-2\&quot;\u001b[39m\n                    \u001b[33mstroke\u001b[39m=\u001b[32m\&quot;#03b8e5\&quot;\u001b[39m\n                    \u001b[33mstroke-width\u001b[39m=\u001b[32m\&quot;2\&quot;\u001b[39m\n                  \u001b[36m&gt;\u001b[39m\n                    \u001b[36m&lt;animatetransform\u001b[39m\n                      \u001b[33mattributeName\u001b[39m=\u001b[32m\&quot;transform\&quot;\u001b[39m\n                      \u001b[33mdur\u001b[39m=\u001b[32m\&quot;0.9s\&quot;\u001b[39m\n                      \u001b[33mfrom\u001b[39m=\u001b[32m\&quot;0 18 18\&quot;\u001b[39m\n                      \u001b[33mrepeatCount\u001b[39m=\u001b[32m\&quot;indefinite\&quot;\u001b[39m\n                      \u001b[33mto\u001b[39m=\u001b[32m\&quot;360 18 18\&quot;\u001b[39m\n                      \u001b[33mtype\u001b[39m=\u001b[32m\&quot;rotate\&quot;\u001b[39m\n                    \u001b[36m/&gt;\u001b[39m\n                  \u001b[36m&lt;/path&gt;\u001b[39m\n                  \u001b[36m&lt;circle\u001b[39m\n                    \u001b[33mcx\u001b[39m=\u001b[32m\&quot;36\&quot;\u001b[39m\n                    \u001b[33mcy\u001b[39m=\u001b[32m\&quot;18\&quot;\u001b[39m\n                    \u001b[33mfill\u001b[39m=\u001b[32m\&quot;#fff\&quot;\u001b[39m\n                    \u001b[33mr\u001b[39m=\u001b[32m\&quot;1\&quot;\u001b[39m\n                  \u001b[36m&gt;\u001b[39m\n                    \u001b[36m&lt;animatetransform\u001b[39m\n                      \u001b[33mattributeName\u001b[39m=\u001b[32m\&quot;transform\&quot;\u001b[39m\n                      \u001b[33mdur\u001b[39m=\u001b[32m\&quot;0.9s\&quot;\u001b[39m\n                      \u001b[33mfrom\u001b[39m=\u001b[32m\&quot;0 18 18\&quot;\u001b[39m\n                      \u001b[33mrepeatCount\u001b[39m=\u001b[32m\&quot;indefinite\&quot;\u001b[39m\n                      \u001b[33mto\u001b[39m=\u001b[32m\&quot;360 18 18\&quot;\u001b[39m\n                      \u001b[33mtype\u001b[39m=\u001b[32m\&quot;rotate\&quot;\u001b[39m\n                    \u001b[36m/&gt;\u001b[39m\n                  \u001b[36m&lt;/circle&gt;\u001b[39m\n                \u001b[36m&lt;/g&gt;\u001b[39m\n              \u001b[36m&lt;/g&gt;\u001b[39m\n            \u001b[36m&lt;/svg&gt;\u001b[39m\n          \u001b[36m&lt;/div&gt;\u001b[39m\n        \u001b[36m&lt;/div&gt;\u001b[39m\n      \u001b[36m&lt;/div&gt;\u001b[39m\n    \u001b[36m&lt;/div&gt;\u001b[39m\n  \u001b[36m&lt;/div&gt;\u001b[39m\n\u001b[36m&lt;/body&gt;\u001b[39m\n    at Object.getElementError (/tmp/RJSCPPF09Y/node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/config.js:37:19)\n    at /tmp/RJSCPPF09Y/node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/query-helpers.js:76:38\n    at /tmp/RJSCPPF09Y/node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/query-helpers.js:52:17\n    at getByRole (/tmp/RJSCPPF09Y/node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/query-helpers.js:95:19)\n    at Object.&lt;anonymous&gt; (/tmp/RJSCPPF09Y/src/__tests__/TopRated.js:346:31)\n    at Promise.then.completed (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/utils.js:276:28)\n    at new Promise (&lt;anonymous&gt;)\n    at callAsyncCircusFn (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/utils.js:216:10)\n    at _callCircusTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:212:40)\n    at _runTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:149:3)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:63:9)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:57:9)\n    at run (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:25:3)\n    at runAndTransformResultsToJestFormat (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:176:21)\n    at jestAdapter (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:109:19)\n    at runTestInternal (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:380:16)\n    at runTest (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:472:34)&quot;
+          ],
+          &quot;fullName&quot;: &quot;Top Rated Route testsWhen the HTTP GET request is successful and the active page is \&quot;Top Rated\&quot;, then the page should consist of an HTML button element with text content as \&quot;Next\&quot;&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;failed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful and the active page is \&quot;Top Rated\&quot;, then the page should consist of an HTML button element with text content as \&quot;Next\&quot;&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_25&quot;,
+          &quot;errorMessages&quot;: [
+            &quot;TestingLibraryElementError: Unable to find an accessible element with the role \&quot;button\&quot; and name `/Next/i`&quot;
+          ]
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Top Rated Route tests&quot;
+          ],
+          &quot;duration&quot;: 71,
+          &quot;failureDetails&quot;: [
+            {}
+          ],
+          &quot;failureMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function\n    at Object.&lt;anonymous&gt; (/tmp/RJSCPPF09Y/src/__tests__/TopRated.js:373:24)\n    at _callCircusTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:212:5)\n    at _runTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:149:3)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:63:9)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:57:9)\n    at run (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:25:3)\n    at runAndTransformResultsToJestFormat (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:176:21)\n    at jestAdapter (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:109:19)\n    at runTestInternal (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:380:16)\n    at runTest (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:472:34)&quot;
+          ],
+          &quot;fullName&quot;: &quot;Top Rated Route testsWhen the HTTP GET request is successful and the active page is \&quot;Top Rated\&quot;, then the page should consist of an HTML paragraph element with text content as \&quot;1\&quot; representing the page number&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;failed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful and the active page is \&quot;Top Rated\&quot;, then the page should consist of an HTML paragraph element with text content as \&quot;1\&quot; representing the page number&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_26&quot;,
+          &quot;errorMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function&quot;
+          ]
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Top Rated Route tests&quot;
+          ],
+          &quot;duration&quot;: 97,
+          &quot;failureDetails&quot;: [
+            {}
+          ],
+          &quot;failureMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function\n    at Object.&lt;anonymous&gt; (/tmp/RJSCPPF09Y/src/__tests__/TopRated.js:397:24)\n    at _callCircusTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:212:5)\n    at _runTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:149:3)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:63:9)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:57:9)\n    at run (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:25:3)\n    at runAndTransformResultsToJestFormat (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:176:21)\n    at jestAdapter (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:109:19)\n    at runTestInternal (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:380:16)\n    at runTest (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:472:34)&quot;
+          ],
+          &quot;fullName&quot;: &quot;Top Rated Route testsWhen the HTTP GET request is successful and the active page is \&quot;Top Rated\&quot;, and the Next button is clicked, an HTTP GET request should be made with the next page number as the value to query parameter \&quot;page\&quot;&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;failed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful and the active page is \&quot;Top Rated\&quot;, and the Next button is clicked, an HTTP GET request should be made with the next page number as the value to query parameter \&quot;page\&quot;&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_27&quot;,
+          &quot;errorMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function&quot;
+          ]
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Top Rated Route tests&quot;
+          ],
+          &quot;duration&quot;: 40,
+          &quot;failureDetails&quot;: [
+            {}
+          ],
+          &quot;failureMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function\n    at Object.&lt;anonymous&gt; (/tmp/RJSCPPF09Y/src/__tests__/TopRated.js:421:24)\n    at _callCircusTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:212:5)\n    at _runTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:149:3)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:63:9)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:57:9)\n    at run (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:25:3)\n    at runAndTransformResultsToJestFormat (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:176:21)\n    at jestAdapter (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:109:19)\n    at runTestInternal (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:380:16)\n    at runTest (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:472:34)&quot;
+          ],
+          &quot;fullName&quot;: &quot;Top Rated Route testsWhen the HTTP GET request is successful and the active page is \&quot;Top Rated\&quot;, and the Prev button is clicked when the page number is \&quot;1\&quot;, an HTTP GET request should not be made&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;failed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful and the active page is \&quot;Top Rated\&quot;, and the Prev button is clicked when the page number is \&quot;1\&quot;, an HTTP GET request should not be made&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_28&quot;,
+          &quot;errorMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function&quot;
+          ]
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Top Rated Route tests&quot;
+          ],
+          &quot;duration&quot;: 84,
+          &quot;failureDetails&quot;: [
+            {}
+          ],
+          &quot;failureMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function\n    at Object.&lt;anonymous&gt; (/tmp/RJSCPPF09Y/src/__tests__/TopRated.js:450:24)\n    at _callCircusTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:212:5)\n    at _runTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:149:3)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:63:9)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:57:9)\n    at run (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:25:3)\n    at runAndTransformResultsToJestFormat (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:176:21)\n    at jestAdapter (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:109:19)\n    at runTestInternal (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:380:16)\n    at runTest (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:472:34)&quot;
+          ],
+          &quot;fullName&quot;: &quot;Top Rated Route testsWhen the HTTP GET request is successful and the active page is \&quot;Top Rated\&quot;, and the Prev button is clicked after clicking the Next button, an HTTP GET request should be made with the previous page number as the value to query parameter \&quot;page\&quot;&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;failed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful and the active page is \&quot;Top Rated\&quot;, and the Prev button is clicked after clicking the Next button, an HTTP GET request should be made with the previous page number as the value to query parameter \&quot;page\&quot;&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_29&quot;,
+          &quot;errorMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function&quot;
+          ]
+        }
+      ],
+      &quot;failureMessage&quot;: &quot;  ● :::RJSCPPPIOZ_TEST_SUITE_3:::Top Rated Route tests › :::RJSCPPPIOZ_TEST_21:::When the HTTP GET request is successful and the active page is \&quot;Top Rated\&quot;, then the page should consist of an HTML element with text content as \&quot;title\&quot; received from the response within \&quot;results\&quot; list:::5:::\n\n    TypeError: expect(...).toBeInTheDocument is not a function\n\n      223 |         },\n      224 |       ),\n    &gt; 225 |     ).toBeInTheDocument()\n          |       ^\n      226 |\n      227 |     for (let i = 0; i &lt; 6; i += 1) {\n      228 |       const paragraphEl = screen.getByText(\n\n      at Object.&lt;anonymous&gt; (src/__tests__/TopRated.js:225:7)\n\n  ● :::RJSCPPPIOZ_TEST_SUITE_3:::Top Rated Route tests › :::RJSCPPPIOZ_TEST_22:::When the HTTP GET request is successful and the active page is \&quot;Top Rated\&quot;, then the page should consist of an HTML element with text content as value of the key \&quot;vote_average\&quot; received from the response within \&quot;results\&quot; list:::5:::\n\n    TypeError: expect(...).toBeInTheDocument is not a function\n\n      261 |         },\n      262 |       ),\n    &gt; 263 |     ).toBeInTheDocument()\n          |       ^\n      264 |\n      265 |     for (let i = 0; i &lt; 6; i += 1) {\n      266 |       const ratings = screen.getAllByText(\n\n      at Object.&lt;anonymous&gt; (src/__tests__/TopRated.js:263:7)\n\n  ● :::RJSCPPPIOZ_TEST_SUITE_3:::Top Rated Route tests › :::RJSCPPPIOZ_TEST_24:::When the HTTP GET request is successful and the active page is \&quot;Top Rated\&quot;, then the page should consist of an HTML button element with text content as \&quot;Prev\&quot;:::15:::\n\n    TypeError: expect(...).toBeInTheDocument is not a function\n\n      324 |     })\n      325 |\n    &gt; 326 |     expect(PrevButton).toBeInTheDocument()\n          |                        ^\n      327 |     expect(NextButton).toBeInTheDocument()\n      328 |   })\n      329 |   it(&#x27;:::RJSCPPPIOZ_TEST_25:::When the HTTP GET request is successful and the active page is \&quot;Top Rated\&quot;, then the page should consist of an HTML button element with text content as \&quot;Next\&quot;:::15:::&#x27;, async () =&gt; {\n\n      at Object.&lt;anonymous&gt; (src/__tests__/TopRated.js:326:24)\n\n  ● :::RJSCPPPIOZ_TEST_SUITE_3:::Top Rated Route tests › :::RJSCPPPIOZ_TEST_25:::When the HTTP GET request is successful and the active page is \&quot;Top Rated\&quot;, then the page should consist of an HTML button element with text content as \&quot;Next\&quot;:::15:::\n\n    TestingLibraryElementError: Unable to find an accessible element with the role \&quot;button\&quot; and name `/Next/i`\n\n    Here are the accessible roles:\n\n      navigation:\n\n      Name \&quot;\&quot;:\n      \u001b[36m&lt;nav\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;navbar\&quot;\u001b[39m\n      \u001b[36m/&gt;\u001b[39m\n\n      --------------------------------------------------\n      heading:\n\n      Name \&quot;movieDB\&quot;:\n      \u001b[36m&lt;h1\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;logo-title\&quot;\u001b[39m\n      \u001b[36m/&gt;\u001b[39m\n\n      --------------------------------------------------\n      textbox:\n\n      Name \&quot;\&quot;:\n      \u001b[36m&lt;input\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;search-input\&quot;\u001b[39m\n        \u001b[33mplaceholder\u001b[39m=\u001b[32m\&quot;Search movie...\&quot;\u001b[39m\n        \u001b[33mtype\u001b[39m=\u001b[32m\&quot;text\&quot;\u001b[39m\n        \u001b[33mvalue\u001b[39m=\u001b[32m\&quot;\&quot;\u001b[39m\n      \u001b[36m/&gt;\u001b[39m\n\n      --------------------------------------------------\n      button:\n\n      Name \&quot;Search\&quot;:\n      \u001b[36m&lt;button\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;search-btn\&quot;\u001b[39m\n        \u001b[33mtype\u001b[39m=\u001b[32m\&quot;submit\&quot;\u001b[39m\n      \u001b[36m/&gt;\u001b[39m\n\n      --------------------------------------------------\n      list:\n\n      Name \&quot;\&quot;:\n      \u001b[36m&lt;ul\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-menu\&quot;\u001b[39m\n      \u001b[36m/&gt;\u001b[39m\n\n      --------------------------------------------------\n      listitem:\n\n      Name \&quot;\&quot;:\n      \u001b[36m&lt;li\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-item\&quot;\u001b[39m\n      \u001b[36m/&gt;\u001b[39m\n\n      Name \&quot;\&quot;:\n      \u001b[36m&lt;li\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-item\&quot;\u001b[39m\n      \u001b[36m/&gt;\u001b[39m\n\n      Name \&quot;\&quot;:\n      \u001b[36m&lt;li\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-item\&quot;\u001b[39m\n      \u001b[36m/&gt;\u001b[39m\n\n      --------------------------------------------------\n      link:\n\n      Name \&quot;Popular\&quot;:\n      \u001b[36m&lt;a\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-link\&quot;\u001b[39m\n        \u001b[33mhref\u001b[39m=\u001b[32m\&quot;/\&quot;\u001b[39m\n      \u001b[36m/&gt;\u001b[39m\n\n      Name \&quot;Top Rated\&quot;:\n      \u001b[36m&lt;a\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-link\&quot;\u001b[39m\n        \u001b[33mhref\u001b[39m=\u001b[32m\&quot;/top-rated\&quot;\u001b[39m\n      \u001b[36m/&gt;\u001b[39m\n\n      Name \&quot;Upcoming\&quot;:\n      \u001b[36m&lt;a\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-link\&quot;\u001b[39m\n        \u001b[33mhref\u001b[39m=\u001b[32m\&quot;/upcoming\&quot;\u001b[39m\n      \u001b[36m/&gt;\u001b[39m\n\n      --------------------------------------------------\n\n    Ignored nodes: comments, script, style\n    \u001b[36m&lt;body&gt;\u001b[39m\n      \u001b[36m&lt;div&gt;\u001b[39m\n        \u001b[36m&lt;div\u001b[39m\n          \u001b[33mclass\u001b[39m=\u001b[32m\&quot;app-container\&quot;\u001b[39m\n        \u001b[36m&gt;\u001b[39m\n          \u001b[36m&lt;nav\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\&quot;navbar\&quot;\u001b[39m\n          \u001b[36m&gt;\u001b[39m\n            \u001b[36m&lt;h1\u001b[39m\n              \u001b[33mclass\u001b[39m=\u001b[32m\&quot;logo-title\&quot;\u001b[39m\n            \u001b[36m&gt;\u001b[39m\n              \u001b[0mmovieDB\u001b[0m\n            \u001b[36m&lt;/h1&gt;\u001b[39m\n            \u001b[36m&lt;form\u001b[39m\n              \u001b[33mclass\u001b[39m=\u001b[32m\&quot;search-form\&quot;\u001b[39m\n            \u001b[36m&gt;\u001b[39m\n              \u001b[36m&lt;input\u001b[39m\n                \u001b[33mclass\u001b[39m=\u001b[32m\&quot;search-input\&quot;\u001b[39m\n                \u001b[33mplaceholder\u001b[39m=\u001b[32m\&quot;Search movie...\&quot;\u001b[39m\n                \u001b[33mtype\u001b[39m=\u001b[32m\&quot;text\&quot;\u001b[39m\n                \u001b[33mvalue\u001b[39m=\u001b[32m\&quot;\&quot;\u001b[39m\n              \u001b[36m/&gt;\u001b[39m\n              \u001b[36m&lt;button\u001b[39m\n                \u001b[33mclass\u001b[39m=\u001b[32m\&quot;search-btn\&quot;\u001b[39m\n                \u001b[33mtype\u001b[39m=\u001b[32m\&quot;submit\&quot;\u001b[39m\n              \u001b[36m&gt;\u001b[39m\n                \u001b[0mSearch\u001b[0m\n              \u001b[36m&lt;/button&gt;\u001b[39m\n            \u001b[36m&lt;/form&gt;\u001b[39m\n            \u001b[36m&lt;ul\u001b[39m\n              \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-menu\&quot;\u001b[39m\n            \u001b[36m&gt;\u001b[39m\n              \u001b[36m&lt;li\u001b[39m\n                \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-item\&quot;\u001b[39m\n              \u001b[36m&gt;\u001b[39m\n                \u001b[36m&lt;a\u001b[39m\n                  \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-link\&quot;\u001b[39m\n                  \u001b[33mhref\u001b[39m=\u001b[32m\&quot;/\&quot;\u001b[39m\n                \u001b[36m&gt;\u001b[39m\n                  \u001b[0mPopular\u001b[0m\n                \u001b[36m&lt;/a&gt;\u001b[39m\n              \u001b[36m&lt;/li&gt;\u001b[39m\n              \u001b[36m&lt;li\u001b[39m\n                \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-item\&quot;\u001b[39m\n              \u001b[36m&gt;\u001b[39m\n                \u001b[36m&lt;a\u001b[39m\n                  \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-link\&quot;\u001b[39m\n                  \u001b[33mhref\u001b[39m=\u001b[32m\&quot;/top-rated\&quot;\u001b[39m\n                \u001b[36m&gt;\u001b[39m\n                  \u001b[0mTop Rated\u001b[0m\n                \u001b[36m&lt;/a&gt;\u001b[39m\n              \u001b[36m&lt;/li&gt;\u001b[39m\n              \u001b[36m&lt;li\u001b[39m\n                \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-item\&quot;\u001b[39m\n              \u001b[36m&gt;\u001b[39m\n                \u001b[36m&lt;a\u001b[39m\n                  \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-link\&quot;\u001b[39m\n                  \u001b[33mhref\u001b[39m=\u001b[32m\&quot;/upcoming\&quot;\u001b[39m\n                \u001b[36m&gt;\u001b[39m\n                  \u001b[0mUpcoming\u001b[0m\n                \u001b[36m&lt;/a&gt;\u001b[39m\n              \u001b[36m&lt;/li&gt;\u001b[39m\n            \u001b[36m&lt;/ul&gt;\u001b[39m\n          \u001b[36m&lt;/nav&gt;\u001b[39m\n          \u001b[36m&lt;div\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\&quot;page-container\&quot;\u001b[39m\n          \u001b[36m&gt;\u001b[39m\n            \u001b[36m&lt;div\u001b[39m\n              \u001b[33mclass\u001b[39m=\u001b[32m\&quot;loader-container\&quot;\u001b[39m\n            \u001b[36m&gt;\u001b[39m\n              \u001b[36m&lt;div\u001b[39m\n                \u001b[33maria-busy\u001b[39m=\u001b[32m\&quot;true\&quot;\u001b[39m\n                \u001b[33mclass\u001b[39m=\u001b[32m\&quot;\&quot;\u001b[39m\n              \u001b[36m&gt;\u001b[39m\n                \u001b[36m&lt;svg\u001b[39m\n                  \u001b[33maria-label\u001b[39m=\u001b[32m\&quot;audio-loading\&quot;\u001b[39m\n                  \u001b[33mheight\u001b[39m=\u001b[32m\&quot;50\&quot;\u001b[39m\n                  \u001b[33mviewBox\u001b[39m=\u001b[32m\&quot;0 0 38 38\&quot;\u001b[39m\n                  \u001b[33mwidth\u001b[39m=\u001b[32m\&quot;50\&quot;\u001b[39m\n                  \u001b[33mxmlns\u001b[39m=\u001b[32m\&quot;http://www.w3.org/2000/svg\&quot;\u001b[39m\n                \u001b[36m&gt;\u001b[39m\n                  \u001b[36m&lt;defs&gt;\u001b[39m\n                    \u001b[36m&lt;lineargradient\u001b[39m\n                      \u001b[33mid\u001b[39m=\u001b[32m\&quot;a\&quot;\u001b[39m\n                      \u001b[33mx1\u001b[39m=\u001b[32m\&quot;8.042%\&quot;\u001b[39m\n                      \u001b[33mx2\u001b[39m=\u001b[32m\&quot;65.682%\&quot;\u001b[39m\n                      \u001b[33my1\u001b[39m=\u001b[32m\&quot;0%\&quot;\u001b[39m\n                      \u001b[33my2\u001b[39m=\u001b[32m\&quot;23.865%\&quot;\u001b[39m\n                    \u001b[36m&gt;\u001b[39m\n                      \u001b[36m&lt;stop\u001b[39m\n                        \u001b[33moffset\u001b[39m=\u001b[32m\&quot;0%\&quot;\u001b[39m\n                        \u001b[33mstop-color\u001b[39m=\u001b[32m\&quot;#03b8e5\&quot;\u001b[39m\n                        \u001b[33mstop-opacity\u001b[39m=\u001b[32m\&quot;0\&quot;\u001b[39m\n                      \u001b[36m/&gt;\u001b[39m\n                      \u001b[36m&lt;stop\u001b[39m\n                        \u001b[33moffset\u001b[39m=\u001b[32m\&quot;63.146%\&quot;\u001b[39m\n                        \u001b[33mstop-color\u001b[39m=\u001b[32m\&quot;#03b8e5\&quot;\u001b[39m\n                        \u001b[33mstop-opacity\u001b[39m=\u001b[32m\&quot;.631\&quot;\u001b[39m\n                      \u001b[36m/&gt;\u001b[39m\n                      \u001b[36m&lt;stop\u001b[39m\n                        \u001b[33moffset\u001b[39m=\u001b[32m\&quot;100%\&quot;\u001b[39m\n                        \u001b[33mstop-color\u001b[39m=\u001b[32m\&quot;#03b8e5\&quot;\u001b[39m\n                      \u001b[36m/&gt;\u001b[39m\n                    \u001b[36m&lt;/lineargradient&gt;\u001b[39m\n                  \u001b[36m&lt;/defs&gt;\u001b[39m\n                  \u001b[36m&lt;g\u001b[39m\n                    \u001b[33mfill\u001b[39m=\u001b[32m\&quot;none\&quot;\u001b[39m\n                    \u001b[33mfill-rule\u001b[39m=\u001b[32m\&quot;evenodd\&quot;\u001b[39m\n                  \u001b[36m&gt;\u001b[39m\n                    \u001b[36m&lt;g\u001b[39m\n                      \u001b[33mtransform\u001b[39m=\u001b[32m\&quot;translate(1 1)\&quot;\u001b[39m\n                    \u001b[36m&gt;\u001b[39m\n                      \u001b[36m&lt;path\u001b[39m\n                        \u001b[33md\u001b[39m=\u001b[32m\&quot;M36 18c0-9.94-8.06-18-18-18\&quot;\u001b[39m\n                        \u001b[33mid\u001b[39m=\u001b[32m\&quot;Oval-2\&quot;\u001b[39m\n                        \u001b[33mstroke\u001b[39m=\u001b[32m\&quot;#03b8e5\&quot;\u001b[39m\n                        \u001b[33mstroke-width\u001b[39m=\u001b[32m\&quot;2\&quot;\u001b[39m\n                      \u001b[36m&gt;\u001b[39m\n                        \u001b[36m&lt;animatetransform\u001b[39m\n                          \u001b[33mattributeName\u001b[39m=\u001b[32m\&quot;transform\&quot;\u001b[39m\n                          \u001b[33mdur\u001b[39m=\u001b[32m\&quot;0.9s\&quot;\u001b[39m\n                          \u001b[33mfrom\u001b[39m=\u001b[32m\&quot;0 18 18\&quot;\u001b[39m\n                          \u001b[33mrepeatCount\u001b[39m=\u001b[32m\&quot;indefinite\&quot;\u001b[39m\n                          \u001b[33mto\u001b[39m=\u001b[32m\&quot;360 18 18\&quot;\u001b[39m\n                          \u001b[33mtype\u001b[39m=\u001b[32m\&quot;rotate\&quot;\u001b[39m\n                        \u001b[36m/&gt;\u001b[39m\n                      \u001b[36m&lt;/path&gt;\u001b[39m\n                      \u001b[36m&lt;circle\u001b[39m\n                        \u001b[33mcx\u001b[39m=\u001b[32m\&quot;36\&quot;\u001b[39m\n                        \u001b[33mcy\u001b[39m=\u001b[32m\&quot;18\&quot;\u001b[39m\n                        \u001b[33mfill\u001b[39m=\u001b[32m\&quot;#fff\&quot;\u001b[39m\n                        \u001b[33mr\u001b[39m=\u001b[32m\&quot;1\&quot;\u001b[39m\n                      \u001b[36m&gt;\u001b[39m\n                        \u001b[36m&lt;animatetransform\u001b[39m\n                          \u001b[33mattributeName\u001b[39m=\u001b[32m\&quot;transform\&quot;\u001b[39m\n                          \u001b[33mdur\u001b[39m=\u001b[32m\&quot;0.9s\&quot;\u001b[39m\n                          \u001b[33mfrom\u001b[39m=\u001b[32m\&quot;0 18 18\&quot;\u001b[39m\n                          \u001b[33mrepeatCount\u001b[39m=\u001b[32m\&quot;indefinite\&quot;\u001b[39m\n                          \u001b[33mto\u001b[39m=\u001b[32m\&quot;360 18 18\&quot;\u001b[39m\n                          \u001b[33mtype\u001b[39m=\u001b[32m\&quot;rotate\&quot;\u001b[39m\n                        \u001b[36m/&gt;\u001b[39m\n                      \u001b[36m&lt;/circle&gt;\u001b[39m\n                    \u001b[36m&lt;/g&gt;\u001b[39m\n                  \u001b[36m&lt;/g&gt;\u001b[39m\n                \u001b[36m&lt;/svg&gt;\u001b[39m\n              \u001b[36m&lt;/div&gt;\u001b[39m\n            \u001b[36m&lt;/div&gt;\u001b[39m\n          \u001b[36m&lt;/div&gt;\u001b[39m\n        \u001b[36m&lt;/div&gt;\u001b[39m\n      \u001b[36m&lt;/div&gt;\u001b[39m\n    \u001b[36m&lt;/body&gt;\u001b[39m\n\n      344 |     renderWithBrowserRouter(&lt;App /&gt;)\n      345 |\n    &gt; 346 |     const NextButton = screen.getByRole(&#x27;button&#x27;, {\n          |                               ^\n      347 |       name: /Next/i,\n      348 |       exact: false,\n      349 |     })\n\n      at Object.getElementError (node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/config.js:37:19)\n      at node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/query-helpers.js:76:38\n      at node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/query-helpers.js:52:17\n      at getByRole (node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/query-helpers.js:95:19)\n      at Object.&lt;anonymous&gt; (src/__tests__/TopRated.js:346:31)\n\n  ● :::RJSCPPPIOZ_TEST_SUITE_3:::Top Rated Route tests › :::RJSCPPPIOZ_TEST_26:::When the HTTP GET request is successful and the active page is \&quot;Top Rated\&quot;, then the page should consist of an HTML paragraph element with text content as \&quot;1\&quot; representing the page number:::15:::\n\n    TypeError: expect(...).toBeInTheDocument is not a function\n\n      371 |     const pageNumber = await screen.findByText(&#x27;1&#x27;)\n      372 |\n    &gt; 373 |     expect(pageNumber).toBeInTheDocument()\n          |                        ^\n      374 |   })\n      375 |\n      376 |   it(&#x27;:::RJSCPPPIOZ_TEST_27:::When the HTTP GET request is successful and the active page is \&quot;Top Rated\&quot;, and the Next button is clicked, an HTTP GET request should be made with the next page number as the value to query parameter \&quot;page\&quot;:::15:::&#x27;, async () =&gt; {\n\n      at Object.&lt;anonymous&gt; (src/__tests__/TopRated.js:373:24)\n\n  ● :::RJSCPPPIOZ_TEST_SUITE_3:::Top Rated Route tests › :::RJSCPPPIOZ_TEST_27:::When the HTTP GET request is successful and the active page is \&quot;Top Rated\&quot;, and the Next button is clicked, an HTTP GET request should be made with the next page number as the value to query parameter \&quot;page\&quot;:::15:::\n\n    TypeError: expect(...).toBeInTheDocument is not a function\n\n      395 |       exact: false,\n      396 |     })\n    &gt; 397 |     expect(NextButton).toBeInTheDocument()\n          |                        ^\n      398 |     userEvent.click(NextButton)\n      399 |\n      400 |     const pageNumber = await screen.findByText(&#x27;2&#x27;)\n\n      at Object.&lt;anonymous&gt; (src/__tests__/TopRated.js:397:24)\n\n  ● :::RJSCPPPIOZ_TEST_SUITE_3:::Top Rated Route tests › :::RJSCPPPIOZ_TEST_28:::When the HTTP GET request is successful and the active page is \&quot;Top Rated\&quot;, and the Prev button is clicked when the page number is \&quot;1\&quot;, an HTTP GET request should not be made:::15:::\n\n    TypeError: expect(...).toBeInTheDocument is not a function\n\n      419 |     renderWithBrowserRouter(&lt;App /&gt;)\n      420 |     const pageNumber = await screen.findByText(&#x27;1&#x27;)\n    &gt; 421 |     expect(pageNumber).toBeInTheDocument()\n          |                        ^\n      422 |\n      423 |     const PrevButton = await screen.findByRole(&#x27;button&#x27;, {\n      424 |       name: /Prev/i,\n\n      at Object.&lt;anonymous&gt; (src/__tests__/TopRated.js:421:24)\n\n  ● :::RJSCPPPIOZ_TEST_SUITE_3:::Top Rated Route tests › :::RJSCPPPIOZ_TEST_29:::When the HTTP GET request is successful and the active page is \&quot;Top Rated\&quot;, and the Prev button is clicked after clicking the Next button, an HTTP GET request should be made with the previous page number as the value to query parameter \&quot;page\&quot;:::15:::\n\n    TypeError: expect(...).toBeInTheDocument is not a function\n\n      448 |     renderWithBrowserRouter(&lt;App /&gt;)\n      449 |     const pageNumber = await screen.findByText(&#x27;1&#x27;)\n    &gt; 450 |     expect(pageNumber).toBeInTheDocument()\n          |                        ^\n      451 |     const NextButton = await screen.findByRole(&#x27;button&#x27;, {\n      452 |       name: /Next/i,\n      453 |       exact: false,\n\n      at Object.&lt;anonymous&gt; (src/__tests__/TopRated.js:450:24)\n&quot;
+    },
+    {
+      &quot;leaks&quot;: false,
+      &quot;numFailingTests&quot;: 8,
+      &quot;numPassingTests&quot;: 3,
+      &quot;numPendingTests&quot;: 0,
+      &quot;numTodoTests&quot;: 0,
+      &quot;openHandles&quot;: [],
+      &quot;perfStats&quot;: {
+        &quot;end&quot;: 1787488712393,
+        &quot;runtime&quot;: 2387,
+        &quot;slow&quot;: false,
+        &quot;start&quot;: 1787488710006
+      },
+      &quot;skipped&quot;: false,
+      &quot;snapshot&quot;: {
+        &quot;added&quot;: 0,
+        &quot;fileDeleted&quot;: false,
+        &quot;matched&quot;: 0,
+        &quot;unchecked&quot;: 0,
+        &quot;uncheckedKeys&quot;: [],
+        &quot;unmatched&quot;: 0,
+        &quot;updated&quot;: 0
+      },
+      &quot;testFilePath&quot;: &quot;/tmp/RJSCPPF09Y/src/__tests__/Upcoming.js&quot;,
+      &quot;testResults&quot;: [
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Upcoming Route tests&quot;
+          ],
+          &quot;duration&quot;: 78,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Upcoming Route testsWhen the Page is opened, an HTTP GET request should be made to the given \&quot;upcomingMoviesURL\&quot; to get the list of all upcoming movies&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;When the Page is opened, an HTTP GET request should be made to the given \&quot;upcomingMoviesURL\&quot; to get the list of all upcoming movies&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_30&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Upcoming Route tests&quot;
+          ],
+          &quot;duration&quot;: 112,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Upcoming Route testsWhen the HTTP GET request is successful and the active page is \&quot;Upcoming\&quot;, then the page should consist of an HTML image element with src as the value of the key \&quot;poster_path\&quot; received from the response within \&quot;results\&quot; list&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful and the active page is \&quot;Upcoming\&quot;, then the page should consist of an HTML image element with src as the value of the key \&quot;poster_path\&quot; received from the response within \&quot;results\&quot; list&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_31&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Upcoming Route tests&quot;
+          ],
+          &quot;duration&quot;: 76,
+          &quot;failureDetails&quot;: [
+            {}
+          ],
+          &quot;failureMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function\n    at Object.&lt;anonymous&gt; (/tmp/RJSCPPF09Y/src/__tests__/Upcoming.js:221:7)\n    at _callCircusTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:212:5)\n    at _runTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:149:3)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:63:9)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:57:9)\n    at run (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:25:3)\n    at runAndTransformResultsToJestFormat (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:176:21)\n    at jestAdapter (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:109:19)\n    at runTestInternal (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:380:16)\n    at runTest (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:472:34)&quot;
+          ],
+          &quot;fullName&quot;: &quot;Upcoming Route testsWhen the HTTP GET request is successful and the active page is \&quot;Upcoming\&quot;, then the page should consist of an HTML element with text content as \&quot;title\&quot; received from the response within \&quot;results\&quot; list&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;failed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful and the active page is \&quot;Upcoming\&quot;, then the page should consist of an HTML element with text content as \&quot;title\&quot; received from the response within \&quot;results\&quot; list&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_32&quot;,
+          &quot;errorMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function&quot;
+          ]
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Upcoming Route tests&quot;
+          ],
+          &quot;duration&quot;: 100,
+          &quot;failureDetails&quot;: [
+            {}
+          ],
+          &quot;failureMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function\n    at Object.&lt;anonymous&gt; (/tmp/RJSCPPF09Y/src/__tests__/Upcoming.js:258:7)\n    at _callCircusTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:212:5)\n    at _runTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:149:3)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:63:9)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:57:9)\n    at run (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:25:3)\n    at runAndTransformResultsToJestFormat (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:176:21)\n    at jestAdapter (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:109:19)\n    at runTestInternal (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:380:16)\n    at runTest (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:472:34)&quot;
+          ],
+          &quot;fullName&quot;: &quot;Upcoming Route testsWhen the HTTP GET request is successful and the active page is \&quot;Upcoming\&quot;, then the page should consist of an HTML element with text content as value of the key \&quot;vote_average\&quot; received from the response within \&quot;results\&quot; list&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;failed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful and the active page is \&quot;Upcoming\&quot;, then the page should consist of an HTML element with text content as value of the key \&quot;vote_average\&quot; received from the response within \&quot;results\&quot; list&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_33&quot;,
+          &quot;errorMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function&quot;
+          ]
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Upcoming Route tests&quot;
+          ],
+          &quot;duration&quot;: 217,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Upcoming Route testsWhen the HTTP GET request is successful and the active page is \&quot;Upcoming\&quot;, then the page should consist of an HTML button element with text content as \&quot;View Details\&quot;&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful and the active page is \&quot;Upcoming\&quot;, then the page should consist of an HTML button element with text content as \&quot;View Details\&quot;&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_34&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Upcoming Route tests&quot;
+          ],
+          &quot;duration&quot;: 113,
+          &quot;failureDetails&quot;: [
+            {}
+          ],
+          &quot;failureMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function\n    at Object.&lt;anonymous&gt; (/tmp/RJSCPPF09Y/src/__tests__/Upcoming.js:320:24)\n    at _callCircusTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:212:5)\n    at _runTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:149:3)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:63:9)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:57:9)\n    at run (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:25:3)\n    at runAndTransformResultsToJestFormat (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:176:21)\n    at jestAdapter (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:109:19)\n    at runTestInternal (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:380:16)\n    at runTest (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:472:34)&quot;
+          ],
+          &quot;fullName&quot;: &quot;Upcoming Route testsWhen the HTTP GET request is successful and the active page is \&quot;Upcoming\&quot;, then the page should consist of an HTML button element with text content as \&quot;Prev\&quot;&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;failed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful and the active page is \&quot;Upcoming\&quot;, then the page should consist of an HTML button element with text content as \&quot;Prev\&quot;&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_35&quot;,
+          &quot;errorMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function&quot;
+          ]
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Upcoming Route tests&quot;
+          ],
+          &quot;duration&quot;: 399,
+          &quot;failureDetails&quot;: [
+            {
+              &quot;name&quot;: &quot;TestingLibraryElementError&quot;
+            }
+          ],
+          &quot;failureMessages&quot;: [
+            &quot;TestingLibraryElementError: Unable to find an accessible element with the role \&quot;button\&quot; and name `/Next/i`\n\nHere are the accessible roles:\n\n  navigation:\n\n  Name \&quot;\&quot;:\n  \u001b[36m&lt;nav\u001b[39m\n    \u001b[33mclass\u001b[39m=\u001b[32m\&quot;navbar\&quot;\u001b[39m\n  \u001b[36m/&gt;\u001b[39m\n\n  --------------------------------------------------\n  heading:\n\n  Name \&quot;movieDB\&quot;:\n  \u001b[36m&lt;h1\u001b[39m\n    \u001b[33mclass\u001b[39m=\u001b[32m\&quot;logo-title\&quot;\u001b[39m\n  \u001b[36m/&gt;\u001b[39m\n\n  --------------------------------------------------\n  textbox:\n\n  Name \&quot;\&quot;:\n  \u001b[36m&lt;input\u001b[39m\n    \u001b[33mclass\u001b[39m=\u001b[32m\&quot;search-input\&quot;\u001b[39m\n    \u001b[33mplaceholder\u001b[39m=\u001b[32m\&quot;Search movie...\&quot;\u001b[39m\n    \u001b[33mtype\u001b[39m=\u001b[32m\&quot;text\&quot;\u001b[39m\n    \u001b[33mvalue\u001b[39m=\u001b[32m\&quot;\&quot;\u001b[39m\n  \u001b[36m/&gt;\u001b[39m\n\n  --------------------------------------------------\n  button:\n\n  Name \&quot;Search\&quot;:\n  \u001b[36m&lt;button\u001b[39m\n    \u001b[33mclass\u001b[39m=\u001b[32m\&quot;search-btn\&quot;\u001b[39m\n    \u001b[33mtype\u001b[39m=\u001b[32m\&quot;submit\&quot;\u001b[39m\n  \u001b[36m/&gt;\u001b[39m\n\n  --------------------------------------------------\n  list:\n\n  Name \&quot;\&quot;:\n  \u001b[36m&lt;ul\u001b[39m\n    \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-menu\&quot;\u001b[39m\n  \u001b[36m/&gt;\u001b[39m\n\n  --------------------------------------------------\n  listitem:\n\n  Name \&quot;\&quot;:\n  \u001b[36m&lt;li\u001b[39m\n    \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-item\&quot;\u001b[39m\n  \u001b[36m/&gt;\u001b[39m\n\n  Name \&quot;\&quot;:\n  \u001b[36m&lt;li\u001b[39m\n    \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-item\&quot;\u001b[39m\n  \u001b[36m/&gt;\u001b[39m\n\n  Name \&quot;\&quot;:\n  \u001b[36m&lt;li\u001b[39m\n    \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-item\&quot;\u001b[39m\n  \u001b[36m/&gt;\u001b[39m\n\n  --------------------------------------------------\n  link:\n\n  Name \&quot;Popular\&quot;:\n  \u001b[36m&lt;a\u001b[39m\n    \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-link\&quot;\u001b[39m\n    \u001b[33mhref\u001b[39m=\u001b[32m\&quot;/\&quot;\u001b[39m\n  \u001b[36m/&gt;\u001b[39m\n\n  Name \&quot;Top Rated\&quot;:\n  \u001b[36m&lt;a\u001b[39m\n    \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-link\&quot;\u001b[39m\n    \u001b[33mhref\u001b[39m=\u001b[32m\&quot;/top-rated\&quot;\u001b[39m\n  \u001b[36m/&gt;\u001b[39m\n\n  Name \&quot;Upcoming\&quot;:\n  \u001b[36m&lt;a\u001b[39m\n    \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-link\&quot;\u001b[39m\n    \u001b[33mhref\u001b[39m=\u001b[32m\&quot;/upcoming\&quot;\u001b[39m\n  \u001b[36m/&gt;\u001b[39m\n\n  --------------------------------------------------\n\nIgnored nodes: comments, script, style\n\u001b[36m&lt;body&gt;\u001b[39m\n  \u001b[36m&lt;div&gt;\u001b[39m\n    \u001b[36m&lt;div\u001b[39m\n      \u001b[33mclass\u001b[39m=\u001b[32m\&quot;app-container\&quot;\u001b[39m\n    \u001b[36m&gt;\u001b[39m\n      \u001b[36m&lt;nav\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;navbar\&quot;\u001b[39m\n      \u001b[36m&gt;\u001b[39m\n        \u001b[36m&lt;h1\u001b[39m\n          \u001b[33mclass\u001b[39m=\u001b[32m\&quot;logo-title\&quot;\u001b[39m\n        \u001b[36m&gt;\u001b[39m\n          \u001b[0mmovieDB\u001b[0m\n        \u001b[36m&lt;/h1&gt;\u001b[39m\n        \u001b[36m&lt;form\u001b[39m\n          \u001b[33mclass\u001b[39m=\u001b[32m\&quot;search-form\&quot;\u001b[39m\n        \u001b[36m&gt;\u001b[39m\n          \u001b[36m&lt;input\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\&quot;search-input\&quot;\u001b[39m\n            \u001b[33mplaceholder\u001b[39m=\u001b[32m\&quot;Search movie...\&quot;\u001b[39m\n            \u001b[33mtype\u001b[39m=\u001b[32m\&quot;text\&quot;\u001b[39m\n            \u001b[33mvalue\u001b[39m=\u001b[32m\&quot;\&quot;\u001b[39m\n          \u001b[36m/&gt;\u001b[39m\n          \u001b[36m&lt;button\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\&quot;search-btn\&quot;\u001b[39m\n            \u001b[33mtype\u001b[39m=\u001b[32m\&quot;submit\&quot;\u001b[39m\n          \u001b[36m&gt;\u001b[39m\n            \u001b[0mSearch\u001b[0m\n          \u001b[36m&lt;/button&gt;\u001b[39m\n        \u001b[36m&lt;/form&gt;\u001b[39m\n        \u001b[36m&lt;ul\u001b[39m\n          \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-menu\&quot;\u001b[39m\n        \u001b[36m&gt;\u001b[39m\n          \u001b[36m&lt;li\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-item\&quot;\u001b[39m\n          \u001b[36m&gt;\u001b[39m\n            \u001b[36m&lt;a\u001b[39m\n              \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-link\&quot;\u001b[39m\n              \u001b[33mhref\u001b[39m=\u001b[32m\&quot;/\&quot;\u001b[39m\n            \u001b[36m&gt;\u001b[39m\n              \u001b[0mPopular\u001b[0m\n            \u001b[36m&lt;/a&gt;\u001b[39m\n          \u001b[36m&lt;/li&gt;\u001b[39m\n          \u001b[36m&lt;li\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-item\&quot;\u001b[39m\n          \u001b[36m&gt;\u001b[39m\n            \u001b[36m&lt;a\u001b[39m\n              \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-link\&quot;\u001b[39m\n              \u001b[33mhref\u001b[39m=\u001b[32m\&quot;/top-rated\&quot;\u001b[39m\n            \u001b[36m&gt;\u001b[39m\n              \u001b[0mTop Rated\u001b[0m\n            \u001b[36m&lt;/a&gt;\u001b[39m\n          \u001b[36m&lt;/li&gt;\u001b[39m\n          \u001b[36m&lt;li\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-item\&quot;\u001b[39m\n          \u001b[36m&gt;\u001b[39m\n            \u001b[36m&lt;a\u001b[39m\n              \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-link\&quot;\u001b[39m\n              \u001b[33mhref\u001b[39m=\u001b[32m\&quot;/upcoming\&quot;\u001b[39m\n            \u001b[36m&gt;\u001b[39m\n              \u001b[0mUpcoming\u001b[0m\n            \u001b[36m&lt;/a&gt;\u001b[39m\n          \u001b[36m&lt;/li&gt;\u001b[39m\n        \u001b[36m&lt;/ul&gt;\u001b[39m\n      \u001b[36m&lt;/nav&gt;\u001b[39m\n      \u001b[36m&lt;div\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;page-container\&quot;\u001b[39m\n      \u001b[36m&gt;\u001b[39m\n        \u001b[36m&lt;div\u001b[39m\n          \u001b[33mclass\u001b[39m=\u001b[32m\&quot;loader-container\&quot;\u001b[39m\n        \u001b[36m&gt;\u001b[39m\n          \u001b[36m&lt;div\u001b[39m\n            \u001b[33maria-busy\u001b[39m=\u001b[32m\&quot;true\&quot;\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\&quot;\&quot;\u001b[39m\n          \u001b[36m&gt;\u001b[39m\n            \u001b[36m&lt;svg\u001b[39m\n              \u001b[33maria-label\u001b[39m=\u001b[32m\&quot;audio-loading\&quot;\u001b[39m\n              \u001b[33mheight\u001b[39m=\u001b[32m\&quot;50\&quot;\u001b[39m\n              \u001b[33mviewBox\u001b[39m=\u001b[32m\&quot;0 0 38 38\&quot;\u001b[39m\n              \u001b[33mwidth\u001b[39m=\u001b[32m\&quot;50\&quot;\u001b[39m\n              \u001b[33mxmlns\u001b[39m=\u001b[32m\&quot;http://www.w3.org/2000/svg\&quot;\u001b[39m\n            \u001b[36m&gt;\u001b[39m\n              \u001b[36m&lt;defs&gt;\u001b[39m\n                \u001b[36m&lt;lineargradient\u001b[39m\n                  \u001b[33mid\u001b[39m=\u001b[32m\&quot;a\&quot;\u001b[39m\n                  \u001b[33mx1\u001b[39m=\u001b[32m\&quot;8.042%\&quot;\u001b[39m\n                  \u001b[33mx2\u001b[39m=\u001b[32m\&quot;65.682%\&quot;\u001b[39m\n                  \u001b[33my1\u001b[39m=\u001b[32m\&quot;0%\&quot;\u001b[39m\n                  \u001b[33my2\u001b[39m=\u001b[32m\&quot;23.865%\&quot;\u001b[39m\n                \u001b[36m&gt;\u001b[39m\n                  \u001b[36m&lt;stop\u001b[39m\n                    \u001b[33moffset\u001b[39m=\u001b[32m\&quot;0%\&quot;\u001b[39m\n                    \u001b[33mstop-color\u001b[39m=\u001b[32m\&quot;#03b8e5\&quot;\u001b[39m\n                    \u001b[33mstop-opacity\u001b[39m=\u001b[32m\&quot;0\&quot;\u001b[39m\n                  \u001b[36m/&gt;\u001b[39m\n                  \u001b[36m&lt;stop\u001b[39m\n                    \u001b[33moffset\u001b[39m=\u001b[32m\&quot;63.146%\&quot;\u001b[39m\n                    \u001b[33mstop-color\u001b[39m=\u001b[32m\&quot;#03b8e5\&quot;\u001b[39m\n                    \u001b[33mstop-opacity\u001b[39m=\u001b[32m\&quot;.631\&quot;\u001b[39m\n                  \u001b[36m/&gt;\u001b[39m\n                  \u001b[36m&lt;stop\u001b[39m\n                    \u001b[33moffset\u001b[39m=\u001b[32m\&quot;100%\&quot;\u001b[39m\n                    \u001b[33mstop-color\u001b[39m=\u001b[32m\&quot;#03b8e5\&quot;\u001b[39m\n                  \u001b[36m/&gt;\u001b[39m\n                \u001b[36m&lt;/lineargradient&gt;\u001b[39m\n              \u001b[36m&lt;/defs&gt;\u001b[39m\n              \u001b[36m&lt;g\u001b[39m\n                \u001b[33mfill\u001b[39m=\u001b[32m\&quot;none\&quot;\u001b[39m\n                \u001b[33mfill-rule\u001b[39m=\u001b[32m\&quot;evenodd\&quot;\u001b[39m\n              \u001b[36m&gt;\u001b[39m\n                \u001b[36m&lt;g\u001b[39m\n                  \u001b[33mtransform\u001b[39m=\u001b[32m\&quot;translate(1 1)\&quot;\u001b[39m\n                \u001b[36m&gt;\u001b[39m\n                  \u001b[36m&lt;path\u001b[39m\n                    \u001b[33md\u001b[39m=\u001b[32m\&quot;M36 18c0-9.94-8.06-18-18-18\&quot;\u001b[39m\n                    \u001b[33mid\u001b[39m=\u001b[32m\&quot;Oval-2\&quot;\u001b[39m\n                    \u001b[33mstroke\u001b[39m=\u001b[32m\&quot;#03b8e5\&quot;\u001b[39m\n                    \u001b[33mstroke-width\u001b[39m=\u001b[32m\&quot;2\&quot;\u001b[39m\n                  \u001b[36m&gt;\u001b[39m\n                    \u001b[36m&lt;animatetransform\u001b[39m\n                      \u001b[33mattributeName\u001b[39m=\u001b[32m\&quot;transform\&quot;\u001b[39m\n                      \u001b[33mdur\u001b[39m=\u001b[32m\&quot;0.9s\&quot;\u001b[39m\n                      \u001b[33mfrom\u001b[39m=\u001b[32m\&quot;0 18 18\&quot;\u001b[39m\n                      \u001b[33mrepeatCount\u001b[39m=\u001b[32m\&quot;indefinite\&quot;\u001b[39m\n                      \u001b[33mto\u001b[39m=\u001b[32m\&quot;360 18 18\&quot;\u001b[39m\n                      \u001b[33mtype\u001b[39m=\u001b[32m\&quot;rotate\&quot;\u001b[39m\n                    \u001b[36m/&gt;\u001b[39m\n                  \u001b[36m&lt;/path&gt;\u001b[39m\n                  \u001b[36m&lt;circle\u001b[39m\n                    \u001b[33mcx\u001b[39m=\u001b[32m\&quot;36\&quot;\u001b[39m\n                    \u001b[33mcy\u001b[39m=\u001b[32m\&quot;18\&quot;\u001b[39m\n                    \u001b[33mfill\u001b[39m=\u001b[32m\&quot;#fff\&quot;\u001b[39m\n                    \u001b[33mr\u001b[39m=\u001b[32m\&quot;1\&quot;\u001b[39m\n                  \u001b[36m&gt;\u001b[39m\n                    \u001b[36m&lt;animatetransform\u001b[39m\n                      \u001b[33mattributeName\u001b[39m=\u001b[32m\&quot;transform\&quot;\u001b[39m\n                      \u001b[33mdur\u001b[39m=\u001b[32m\&quot;0.9s\&quot;\u001b[39m\n                      \u001b[33mfrom\u001b[39m=\u001b[32m\&quot;0 18 18\&quot;\u001b[39m\n                      \u001b[33mrepeatCount\u001b[39m=\u001b[32m\&quot;indefinite\&quot;\u001b[39m\n                      \u001b[33mto\u001b[39m=\u001b[32m\&quot;360 18 18\&quot;\u001b[39m\n                      \u001b[33mtype\u001b[39m=\u001b[32m\&quot;rotate\&quot;\u001b[39m\n                    \u001b[36m/&gt;\u001b[39m\n                  \u001b[36m&lt;/circle&gt;\u001b[39m\n                \u001b[36m&lt;/g&gt;\u001b[39m\n              \u001b[36m&lt;/g&gt;\u001b[39m\n            \u001b[36m&lt;/svg&gt;\u001b[39m\n          \u001b[36m&lt;/div&gt;\u001b[39m\n        \u001b[36m&lt;/div&gt;\u001b[39m\n      \u001b[36m&lt;/div&gt;\u001b[39m\n    \u001b[36m&lt;/div&gt;\u001b[39m\n  \u001b[36m&lt;/div&gt;\u001b[39m\n\u001b[36m&lt;/body&gt;\u001b[39m\n    at Object.getElementError (/tmp/RJSCPPF09Y/node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/config.js:37:19)\n    at /tmp/RJSCPPF09Y/node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/query-helpers.js:76:38\n    at /tmp/RJSCPPF09Y/node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/query-helpers.js:52:17\n    at getByRole (/tmp/RJSCPPF09Y/node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/query-helpers.js:95:19)\n    at Object.&lt;anonymous&gt; (/tmp/RJSCPPF09Y/src/__tests__/Upcoming.js:340:31)\n    at Promise.then.completed (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/utils.js:276:28)\n    at new Promise (&lt;anonymous&gt;)\n    at callAsyncCircusFn (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/utils.js:216:10)\n    at _callCircusTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:212:40)\n    at _runTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:149:3)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:63:9)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:57:9)\n    at run (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:25:3)\n    at runAndTransformResultsToJestFormat (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:176:21)\n    at jestAdapter (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:109:19)\n    at runTestInternal (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:380:16)\n    at runTest (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:472:34)&quot;
+          ],
+          &quot;fullName&quot;: &quot;Upcoming Route testsWhen the HTTP GET request is successful and the active page is \&quot;Upcoming\&quot;, then the page should consist of an HTML button element with text content as \&quot;Next\&quot;&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;failed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful and the active page is \&quot;Upcoming\&quot;, then the page should consist of an HTML button element with text content as \&quot;Next\&quot;&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_36&quot;,
+          &quot;errorMessages&quot;: [
+            &quot;TestingLibraryElementError: Unable to find an accessible element with the role \&quot;button\&quot; and name `/Next/i`&quot;
+          ]
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Upcoming Route tests&quot;
+          ],
+          &quot;duration&quot;: 46,
+          &quot;failureDetails&quot;: [
+            {}
+          ],
+          &quot;failureMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function\n    at Object.&lt;anonymous&gt; (/tmp/RJSCPPF09Y/src/__tests__/Upcoming.js:367:24)\n    at _callCircusTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:212:5)\n    at _runTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:149:3)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:63:9)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:57:9)\n    at run (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:25:3)\n    at runAndTransformResultsToJestFormat (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:176:21)\n    at jestAdapter (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:109:19)\n    at runTestInternal (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:380:16)\n    at runTest (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:472:34)&quot;
+          ],
+          &quot;fullName&quot;: &quot;Upcoming Route testsWhen the HTTP GET request is successful and the active page is \&quot;Upcoming\&quot;, then the page should consist of an HTML paragraph element with text content as \&quot;1\&quot; representing the page number&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;failed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful and the active page is \&quot;Upcoming\&quot;, then the page should consist of an HTML paragraph element with text content as \&quot;1\&quot; representing the page number&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_37&quot;,
+          &quot;errorMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function&quot;
+          ]
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Upcoming Route tests&quot;
+          ],
+          &quot;duration&quot;: 88,
+          &quot;failureDetails&quot;: [
+            {}
+          ],
+          &quot;failureMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function\n    at Object.&lt;anonymous&gt; (/tmp/RJSCPPF09Y/src/__tests__/Upcoming.js:391:24)\n    at _callCircusTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:212:5)\n    at _runTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:149:3)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:63:9)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:57:9)\n    at run (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:25:3)\n    at runAndTransformResultsToJestFormat (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:176:21)\n    at jestAdapter (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:109:19)\n    at runTestInternal (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:380:16)\n    at runTest (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:472:34)&quot;
+          ],
+          &quot;fullName&quot;: &quot;Upcoming Route testsWhen the HTTP GET request is successful and the active page is \&quot;Upcoming\&quot;, and the Next button is clicked, an HTTP GET request should be made with the next page number as the value to query parameter \&quot;page\&quot;&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;failed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful and the active page is \&quot;Upcoming\&quot;, and the Next button is clicked, an HTTP GET request should be made with the next page number as the value to query parameter \&quot;page\&quot;&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_38&quot;,
+          &quot;errorMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function&quot;
+          ]
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Upcoming Route tests&quot;
+          ],
+          &quot;duration&quot;: 28,
+          &quot;failureDetails&quot;: [
+            {}
+          ],
+          &quot;failureMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function\n    at Object.&lt;anonymous&gt; (/tmp/RJSCPPF09Y/src/__tests__/Upcoming.js:415:24)\n    at _callCircusTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:212:5)\n    at _runTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:149:3)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:63:9)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:57:9)\n    at run (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:25:3)\n    at runAndTransformResultsToJestFormat (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:176:21)\n    at jestAdapter (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:109:19)\n    at runTestInternal (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:380:16)\n    at runTest (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:472:34)&quot;
+          ],
+          &quot;fullName&quot;: &quot;Upcoming Route testsWhen the HTTP GET request is successful and the active page is \&quot;Upcoming\&quot;, and the Prev button is clicked when the page number is \&quot;1\&quot;, an HTTP GET request should not be made&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;failed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful and the active page is \&quot;Upcoming\&quot;, and the Prev button is clicked when the page number is \&quot;1\&quot;, an HTTP GET request should not be made&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_39&quot;,
+          &quot;errorMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function&quot;
+          ]
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Upcoming Route tests&quot;
+          ],
+          &quot;duration&quot;: 30,
+          &quot;failureDetails&quot;: [
+            {}
+          ],
+          &quot;failureMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function\n    at Object.&lt;anonymous&gt; (/tmp/RJSCPPF09Y/src/__tests__/Upcoming.js:444:24)\n    at _callCircusTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:212:5)\n    at _runTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:149:3)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:63:9)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:57:9)\n    at run (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:25:3)\n    at runAndTransformResultsToJestFormat (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:176:21)\n    at jestAdapter (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:109:19)\n    at runTestInternal (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:380:16)\n    at runTest (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:472:34)&quot;
+          ],
+          &quot;fullName&quot;: &quot;Upcoming Route testsWhen the HTTP GET request is successful and the active page is \&quot;Upcoming\&quot;, and the Prev button is clicked after clicking the Next button, an HTTP GET request should be made with the previous page number as the value to query parameter \&quot;page\&quot;&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;failed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful and the active page is \&quot;Upcoming\&quot;, and the Prev button is clicked after clicking the Next button, an HTTP GET request should be made with the previous page number as the value to query parameter \&quot;page\&quot;&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_40&quot;,
+          &quot;errorMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function&quot;
+          ]
+        }
+      ],
+      &quot;failureMessage&quot;: &quot;  ● :::RJSCPPPIOZ_TEST_SUITE_4:::Upcoming Route tests › :::RJSCPPPIOZ_TEST_32:::When the HTTP GET request is successful and the active page is \&quot;Upcoming\&quot;, then the page should consist of an HTML element with text content as \&quot;title\&quot; received from the response within \&quot;results\&quot; list:::5:::\n\n    TypeError: expect(...).toBeInTheDocument is not a function\n\n      219 |         },\n      220 |       ),\n    &gt; 221 |     ).toBeInTheDocument()\n          |       ^\n      222 |\n      223 |     for (let i = 0; i &lt; 6; i += 1) {\n      224 |       const paragraphEl = screen.getByText(\n\n      at Object.&lt;anonymous&gt; (src/__tests__/Upcoming.js:221:7)\n\n  ● :::RJSCPPPIOZ_TEST_SUITE_4:::Upcoming Route tests › :::RJSCPPPIOZ_TEST_33:::When the HTTP GET request is successful and the active page is \&quot;Upcoming\&quot;, then the page should consist of an HTML element with text content as value of the key \&quot;vote_average\&quot; received from the response within \&quot;results\&quot; list:::5:::\n\n    TypeError: expect(...).toBeInTheDocument is not a function\n\n      256 |         },\n      257 |       ),\n    &gt; 258 |     ).toBeInTheDocument()\n          |       ^\n      259 |\n      260 |     for (let i = 0; i &lt; 6; i += 1) {\n      261 |       const ratings = screen.getAllByText(\n\n      at Object.&lt;anonymous&gt; (src/__tests__/Upcoming.js:258:7)\n\n  ● :::RJSCPPPIOZ_TEST_SUITE_4:::Upcoming Route tests › :::RJSCPPPIOZ_TEST_35:::When the HTTP GET request is successful and the active page is \&quot;Upcoming\&quot;, then the page should consist of an HTML button element with text content as \&quot;Prev\&quot;:::15:::\n\n    TypeError: expect(...).toBeInTheDocument is not a function\n\n      318 |     })\n      319 |\n    &gt; 320 |     expect(PrevButton).toBeInTheDocument()\n          |                        ^\n      321 |     expect(NextButton).toBeInTheDocument()\n      322 |   })\n      323 |   it(&#x27;:::RJSCPPPIOZ_TEST_36:::When the HTTP GET request is successful and the active page is \&quot;Upcoming\&quot;, then the page should consist of an HTML button element with text content as \&quot;Next\&quot;:::15:::&#x27;, async () =&gt; {\n\n      at Object.&lt;anonymous&gt; (src/__tests__/Upcoming.js:320:24)\n\n  ● :::RJSCPPPIOZ_TEST_SUITE_4:::Upcoming Route tests › :::RJSCPPPIOZ_TEST_36:::When the HTTP GET request is successful and the active page is \&quot;Upcoming\&quot;, then the page should consist of an HTML button element with text content as \&quot;Next\&quot;:::15:::\n\n    TestingLibraryElementError: Unable to find an accessible element with the role \&quot;button\&quot; and name `/Next/i`\n\n    Here are the accessible roles:\n\n      navigation:\n\n      Name \&quot;\&quot;:\n      \u001b[36m&lt;nav\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;navbar\&quot;\u001b[39m\n      \u001b[36m/&gt;\u001b[39m\n\n      --------------------------------------------------\n      heading:\n\n      Name \&quot;movieDB\&quot;:\n      \u001b[36m&lt;h1\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;logo-title\&quot;\u001b[39m\n      \u001b[36m/&gt;\u001b[39m\n\n      --------------------------------------------------\n      textbox:\n\n      Name \&quot;\&quot;:\n      \u001b[36m&lt;input\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;search-input\&quot;\u001b[39m\n        \u001b[33mplaceholder\u001b[39m=\u001b[32m\&quot;Search movie...\&quot;\u001b[39m\n        \u001b[33mtype\u001b[39m=\u001b[32m\&quot;text\&quot;\u001b[39m\n        \u001b[33mvalue\u001b[39m=\u001b[32m\&quot;\&quot;\u001b[39m\n      \u001b[36m/&gt;\u001b[39m\n\n      --------------------------------------------------\n      button:\n\n      Name \&quot;Search\&quot;:\n      \u001b[36m&lt;button\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;search-btn\&quot;\u001b[39m\n        \u001b[33mtype\u001b[39m=\u001b[32m\&quot;submit\&quot;\u001b[39m\n      \u001b[36m/&gt;\u001b[39m\n\n      --------------------------------------------------\n      list:\n\n      Name \&quot;\&quot;:\n      \u001b[36m&lt;ul\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-menu\&quot;\u001b[39m\n      \u001b[36m/&gt;\u001b[39m\n\n      --------------------------------------------------\n      listitem:\n\n      Name \&quot;\&quot;:\n      \u001b[36m&lt;li\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-item\&quot;\u001b[39m\n      \u001b[36m/&gt;\u001b[39m\n\n      Name \&quot;\&quot;:\n      \u001b[36m&lt;li\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-item\&quot;\u001b[39m\n      \u001b[36m/&gt;\u001b[39m\n\n      Name \&quot;\&quot;:\n      \u001b[36m&lt;li\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-item\&quot;\u001b[39m\n      \u001b[36m/&gt;\u001b[39m\n\n      --------------------------------------------------\n      link:\n\n      Name \&quot;Popular\&quot;:\n      \u001b[36m&lt;a\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-link\&quot;\u001b[39m\n        \u001b[33mhref\u001b[39m=\u001b[32m\&quot;/\&quot;\u001b[39m\n      \u001b[36m/&gt;\u001b[39m\n\n      Name \&quot;Top Rated\&quot;:\n      \u001b[36m&lt;a\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-link\&quot;\u001b[39m\n        \u001b[33mhref\u001b[39m=\u001b[32m\&quot;/top-rated\&quot;\u001b[39m\n      \u001b[36m/&gt;\u001b[39m\n\n      Name \&quot;Upcoming\&quot;:\n      \u001b[36m&lt;a\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-link\&quot;\u001b[39m\n        \u001b[33mhref\u001b[39m=\u001b[32m\&quot;/upcoming\&quot;\u001b[39m\n      \u001b[36m/&gt;\u001b[39m\n\n      --------------------------------------------------\n\n    Ignored nodes: comments, script, style\n    \u001b[36m&lt;body&gt;\u001b[39m\n      \u001b[36m&lt;div&gt;\u001b[39m\n        \u001b[36m&lt;div\u001b[39m\n          \u001b[33mclass\u001b[39m=\u001b[32m\&quot;app-container\&quot;\u001b[39m\n        \u001b[36m&gt;\u001b[39m\n          \u001b[36m&lt;nav\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\&quot;navbar\&quot;\u001b[39m\n          \u001b[36m&gt;\u001b[39m\n            \u001b[36m&lt;h1\u001b[39m\n              \u001b[33mclass\u001b[39m=\u001b[32m\&quot;logo-title\&quot;\u001b[39m\n            \u001b[36m&gt;\u001b[39m\n              \u001b[0mmovieDB\u001b[0m\n            \u001b[36m&lt;/h1&gt;\u001b[39m\n            \u001b[36m&lt;form\u001b[39m\n              \u001b[33mclass\u001b[39m=\u001b[32m\&quot;search-form\&quot;\u001b[39m\n            \u001b[36m&gt;\u001b[39m\n              \u001b[36m&lt;input\u001b[39m\n                \u001b[33mclass\u001b[39m=\u001b[32m\&quot;search-input\&quot;\u001b[39m\n                \u001b[33mplaceholder\u001b[39m=\u001b[32m\&quot;Search movie...\&quot;\u001b[39m\n                \u001b[33mtype\u001b[39m=\u001b[32m\&quot;text\&quot;\u001b[39m\n                \u001b[33mvalue\u001b[39m=\u001b[32m\&quot;\&quot;\u001b[39m\n              \u001b[36m/&gt;\u001b[39m\n              \u001b[36m&lt;button\u001b[39m\n                \u001b[33mclass\u001b[39m=\u001b[32m\&quot;search-btn\&quot;\u001b[39m\n                \u001b[33mtype\u001b[39m=\u001b[32m\&quot;submit\&quot;\u001b[39m\n              \u001b[36m&gt;\u001b[39m\n                \u001b[0mSearch\u001b[0m\n              \u001b[36m&lt;/button&gt;\u001b[39m\n            \u001b[36m&lt;/form&gt;\u001b[39m\n            \u001b[36m&lt;ul\u001b[39m\n              \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-menu\&quot;\u001b[39m\n            \u001b[36m&gt;\u001b[39m\n              \u001b[36m&lt;li\u001b[39m\n                \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-item\&quot;\u001b[39m\n              \u001b[36m&gt;\u001b[39m\n                \u001b[36m&lt;a\u001b[39m\n                  \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-link\&quot;\u001b[39m\n                  \u001b[33mhref\u001b[39m=\u001b[32m\&quot;/\&quot;\u001b[39m\n                \u001b[36m&gt;\u001b[39m\n                  \u001b[0mPopular\u001b[0m\n                \u001b[36m&lt;/a&gt;\u001b[39m\n              \u001b[36m&lt;/li&gt;\u001b[39m\n              \u001b[36m&lt;li\u001b[39m\n                \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-item\&quot;\u001b[39m\n              \u001b[36m&gt;\u001b[39m\n                \u001b[36m&lt;a\u001b[39m\n                  \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-link\&quot;\u001b[39m\n                  \u001b[33mhref\u001b[39m=\u001b[32m\&quot;/top-rated\&quot;\u001b[39m\n                \u001b[36m&gt;\u001b[39m\n                  \u001b[0mTop Rated\u001b[0m\n                \u001b[36m&lt;/a&gt;\u001b[39m\n              \u001b[36m&lt;/li&gt;\u001b[39m\n              \u001b[36m&lt;li\u001b[39m\n                \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-item\&quot;\u001b[39m\n              \u001b[36m&gt;\u001b[39m\n                \u001b[36m&lt;a\u001b[39m\n                  \u001b[33mclass\u001b[39m=\u001b[32m\&quot;nav-link\&quot;\u001b[39m\n                  \u001b[33mhref\u001b[39m=\u001b[32m\&quot;/upcoming\&quot;\u001b[39m\n                \u001b[36m&gt;\u001b[39m\n                  \u001b[0mUpcoming\u001b[0m\n                \u001b[36m&lt;/a&gt;\u001b[39m\n              \u001b[36m&lt;/li&gt;\u001b[39m\n            \u001b[36m&lt;/ul&gt;\u001b[39m\n          \u001b[36m&lt;/nav&gt;\u001b[39m\n          \u001b[36m&lt;div\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\&quot;page-container\&quot;\u001b[39m\n          \u001b[36m&gt;\u001b[39m\n            \u001b[36m&lt;div\u001b[39m\n              \u001b[33mclass\u001b[39m=\u001b[32m\&quot;loader-container\&quot;\u001b[39m\n            \u001b[36m&gt;\u001b[39m\n              \u001b[36m&lt;div\u001b[39m\n                \u001b[33maria-busy\u001b[39m=\u001b[32m\&quot;true\&quot;\u001b[39m\n                \u001b[33mclass\u001b[39m=\u001b[32m\&quot;\&quot;\u001b[39m\n              \u001b[36m&gt;\u001b[39m\n                \u001b[36m&lt;svg\u001b[39m\n                  \u001b[33maria-label\u001b[39m=\u001b[32m\&quot;audio-loading\&quot;\u001b[39m\n                  \u001b[33mheight\u001b[39m=\u001b[32m\&quot;50\&quot;\u001b[39m\n                  \u001b[33mviewBox\u001b[39m=\u001b[32m\&quot;0 0 38 38\&quot;\u001b[39m\n                  \u001b[33mwidth\u001b[39m=\u001b[32m\&quot;50\&quot;\u001b[39m\n                  \u001b[33mxmlns\u001b[39m=\u001b[32m\&quot;http://www.w3.org/2000/svg\&quot;\u001b[39m\n                \u001b[36m&gt;\u001b[39m\n                  \u001b[36m&lt;defs&gt;\u001b[39m\n                    \u001b[36m&lt;lineargradient\u001b[39m\n                      \u001b[33mid\u001b[39m=\u001b[32m\&quot;a\&quot;\u001b[39m\n                      \u001b[33mx1\u001b[39m=\u001b[32m\&quot;8.042%\&quot;\u001b[39m\n                      \u001b[33mx2\u001b[39m=\u001b[32m\&quot;65.682%\&quot;\u001b[39m\n                      \u001b[33my1\u001b[39m=\u001b[32m\&quot;0%\&quot;\u001b[39m\n                      \u001b[33my2\u001b[39m=\u001b[32m\&quot;23.865%\&quot;\u001b[39m\n                    \u001b[36m&gt;\u001b[39m\n                      \u001b[36m&lt;stop\u001b[39m\n                        \u001b[33moffset\u001b[39m=\u001b[32m\&quot;0%\&quot;\u001b[39m\n                        \u001b[33mstop-color\u001b[39m=\u001b[32m\&quot;#03b8e5\&quot;\u001b[39m\n                        \u001b[33mstop-opacity\u001b[39m=\u001b[32m\&quot;0\&quot;\u001b[39m\n                      \u001b[36m/&gt;\u001b[39m\n                      \u001b[36m&lt;stop\u001b[39m\n                        \u001b[33moffset\u001b[39m=\u001b[32m\&quot;63.146%\&quot;\u001b[39m\n                        \u001b[33mstop-color\u001b[39m=\u001b[32m\&quot;#03b8e5\&quot;\u001b[39m\n                        \u001b[33mstop-opacity\u001b[39m=\u001b[32m\&quot;.631\&quot;\u001b[39m\n                      \u001b[36m/&gt;\u001b[39m\n                      \u001b[36m&lt;stop\u001b[39m\n                        \u001b[33moffset\u001b[39m=\u001b[32m\&quot;100%\&quot;\u001b[39m\n                        \u001b[33mstop-color\u001b[39m=\u001b[32m\&quot;#03b8e5\&quot;\u001b[39m\n                      \u001b[36m/&gt;\u001b[39m\n                    \u001b[36m&lt;/lineargradient&gt;\u001b[39m\n                  \u001b[36m&lt;/defs&gt;\u001b[39m\n                  \u001b[36m&lt;g\u001b[39m\n                    \u001b[33mfill\u001b[39m=\u001b[32m\&quot;none\&quot;\u001b[39m\n                    \u001b[33mfill-rule\u001b[39m=\u001b[32m\&quot;evenodd\&quot;\u001b[39m\n                  \u001b[36m&gt;\u001b[39m\n                    \u001b[36m&lt;g\u001b[39m\n                      \u001b[33mtransform\u001b[39m=\u001b[32m\&quot;translate(1 1)\&quot;\u001b[39m\n                    \u001b[36m&gt;\u001b[39m\n                      \u001b[36m&lt;path\u001b[39m\n                        \u001b[33md\u001b[39m=\u001b[32m\&quot;M36 18c0-9.94-8.06-18-18-18\&quot;\u001b[39m\n                        \u001b[33mid\u001b[39m=\u001b[32m\&quot;Oval-2\&quot;\u001b[39m\n                        \u001b[33mstroke\u001b[39m=\u001b[32m\&quot;#03b8e5\&quot;\u001b[39m\n                        \u001b[33mstroke-width\u001b[39m=\u001b[32m\&quot;2\&quot;\u001b[39m\n                      \u001b[36m&gt;\u001b[39m\n                        \u001b[36m&lt;animatetransform\u001b[39m\n                          \u001b[33mattributeName\u001b[39m=\u001b[32m\&quot;transform\&quot;\u001b[39m\n                          \u001b[33mdur\u001b[39m=\u001b[32m\&quot;0.9s\&quot;\u001b[39m\n                          \u001b[33mfrom\u001b[39m=\u001b[32m\&quot;0 18 18\&quot;\u001b[39m\n                          \u001b[33mrepeatCount\u001b[39m=\u001b[32m\&quot;indefinite\&quot;\u001b[39m\n                          \u001b[33mto\u001b[39m=\u001b[32m\&quot;360 18 18\&quot;\u001b[39m\n                          \u001b[33mtype\u001b[39m=\u001b[32m\&quot;rotate\&quot;\u001b[39m\n                        \u001b[36m/&gt;\u001b[39m\n                      \u001b[36m&lt;/path&gt;\u001b[39m\n                      \u001b[36m&lt;circle\u001b[39m\n                        \u001b[33mcx\u001b[39m=\u001b[32m\&quot;36\&quot;\u001b[39m\n                        \u001b[33mcy\u001b[39m=\u001b[32m\&quot;18\&quot;\u001b[39m\n                        \u001b[33mfill\u001b[39m=\u001b[32m\&quot;#fff\&quot;\u001b[39m\n                        \u001b[33mr\u001b[39m=\u001b[32m\&quot;1\&quot;\u001b[39m\n                      \u001b[36m&gt;\u001b[39m\n                        \u001b[36m&lt;animatetransform\u001b[39m\n                          \u001b[33mattributeName\u001b[39m=\u001b[32m\&quot;transform\&quot;\u001b[39m\n                          \u001b[33mdur\u001b[39m=\u001b[32m\&quot;0.9s\&quot;\u001b[39m\n                          \u001b[33mfrom\u001b[39m=\u001b[32m\&quot;0 18 18\&quot;\u001b[39m\n                          \u001b[33mrepeatCount\u001b[39m=\u001b[32m\&quot;indefinite\&quot;\u001b[39m\n                          \u001b[33mto\u001b[39m=\u001b[32m\&quot;360 18 18\&quot;\u001b[39m\n                          \u001b[33mtype\u001b[39m=\u001b[32m\&quot;rotate\&quot;\u001b[39m\n                        \u001b[36m/&gt;\u001b[39m\n                      \u001b[36m&lt;/circle&gt;\u001b[39m\n                    \u001b[36m&lt;/g&gt;\u001b[39m\n                  \u001b[36m&lt;/g&gt;\u001b[39m\n                \u001b[36m&lt;/svg&gt;\u001b[39m\n              \u001b[36m&lt;/div&gt;\u001b[39m\n            \u001b[36m&lt;/div&gt;\u001b[39m\n          \u001b[36m&lt;/div&gt;\u001b[39m\n        \u001b[36m&lt;/div&gt;\u001b[39m\n      \u001b[36m&lt;/div&gt;\u001b[39m\n    \u001b[36m&lt;/body&gt;\u001b[39m\n\n      338 |     renderWithBrowserRouter(&lt;App /&gt;)\n      339 |\n    &gt; 340 |     const NextButton = screen.getByRole(&#x27;button&#x27;, {\n          |                               ^\n      341 |       name: /Next/i,\n      342 |       exact: false,\n      343 |     })\n\n      at Object.getElementError (node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/config.js:37:19)\n      at node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/query-helpers.js:76:38\n      at node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/query-helpers.js:52:17\n      at getByRole (node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/query-helpers.js:95:19)\n      at Object.&lt;anonymous&gt; (src/__tests__/Upcoming.js:340:31)\n\n  ● :::RJSCPPPIOZ_TEST_SUITE_4:::Upcoming Route tests › :::RJSCPPPIOZ_TEST_37:::When the HTTP GET request is successful and the active page is \&quot;Upcoming\&quot;, then the page should consist of an HTML paragraph element with text content as \&quot;1\&quot; representing the page number:::15:::\n\n    TypeError: expect(...).toBeInTheDocument is not a function\n\n      365 |     const pageNumber = await screen.findByText(&#x27;1&#x27;)\n      366 |\n    &gt; 367 |     expect(pageNumber).toBeInTheDocument()\n          |                        ^\n      368 |   })\n      369 |\n      370 |   it(&#x27;:::RJSCPPPIOZ_TEST_38:::When the HTTP GET request is successful and the active page is \&quot;Upcoming\&quot;, and the Next button is clicked, an HTTP GET request should be made with the next page number as the value to query parameter \&quot;page\&quot;:::15:::&#x27;, async () =&gt; {\n\n      at Object.&lt;anonymous&gt; (src/__tests__/Upcoming.js:367:24)\n\n  ● :::RJSCPPPIOZ_TEST_SUITE_4:::Upcoming Route tests › :::RJSCPPPIOZ_TEST_38:::When the HTTP GET request is successful and the active page is \&quot;Upcoming\&quot;, and the Next button is clicked, an HTTP GET request should be made with the next page number as the value to query parameter \&quot;page\&quot;:::15:::\n\n    TypeError: expect(...).toBeInTheDocument is not a function\n\n      389 |       exact: false,\n      390 |     })\n    &gt; 391 |     expect(NextButton).toBeInTheDocument()\n          |                        ^\n      392 |     userEvent.click(NextButton)\n      393 |\n      394 |     const pageNumber = await screen.findByText(&#x27;2&#x27;)\n\n      at Object.&lt;anonymous&gt; (src/__tests__/Upcoming.js:391:24)\n\n  ● :::RJSCPPPIOZ_TEST_SUITE_4:::Upcoming Route tests › :::RJSCPPPIOZ_TEST_39:::When the HTTP GET request is successful and the active page is \&quot;Upcoming\&quot;, and the Prev button is clicked when the page number is \&quot;1\&quot;, an HTTP GET request should not be made:::15:::\n\n    TypeError: expect(...).toBeInTheDocument is not a function\n\n      413 |     renderWithBrowserRouter(&lt;App /&gt;)\n      414 |     const pageNumber = await screen.findByText(&#x27;1&#x27;)\n    &gt; 415 |     expect(pageNumber).toBeInTheDocument()\n          |                        ^\n      416 |\n      417 |     const PrevButton = await screen.findByRole(&#x27;button&#x27;, {\n      418 |       name: /Prev/i,\n\n      at Object.&lt;anonymous&gt; (src/__tests__/Upcoming.js:415:24)\n\n  ● :::RJSCPPPIOZ_TEST_SUITE_4:::Upcoming Route tests › :::RJSCPPPIOZ_TEST_40:::When the HTTP GET request is successful and the active page is \&quot;Upcoming\&quot;, and the Prev button is clicked after clicking the Next button, an HTTP GET request should be made with the previous page number as the value to query parameter \&quot;page\&quot;:::15:::\n\n    TypeError: expect(...).toBeInTheDocument is not a function\n\n      442 |     renderWithBrowserRouter(&lt;App /&gt;)\n      443 |     const pageNumber = await screen.findByText(&#x27;1&#x27;)\n    &gt; 444 |     expect(pageNumber).toBeInTheDocument()\n          |                        ^\n      445 |     const NextButton = await screen.findByRole(&#x27;button&#x27;, {\n      446 |       name: /Next/i,\n      447 |       exact: false,\n\n      at Object.&lt;anonymous&gt; (src/__tests__/Upcoming.js:444:24)\n&quot;
+    },
+    {
+      &quot;leaks&quot;: false,
+      &quot;numFailingTests&quot;: 1,
+      &quot;numPassingTests&quot;: 0,
+      &quot;numPendingTests&quot;: 0,
+      &quot;numTodoTests&quot;: 0,
+      &quot;openHandles&quot;: [],
+      &quot;perfStats&quot;: {
+        &quot;end&quot;: 1787488713571,
+        &quot;runtime&quot;: 1157,
+        &quot;slow&quot;: false,
+        &quot;start&quot;: 1787488712414
+      },
+      &quot;skipped&quot;: false,
+      &quot;snapshot&quot;: {
+        &quot;added&quot;: 0,
+        &quot;fileDeleted&quot;: false,
+        &quot;matched&quot;: 0,
+        &quot;unchecked&quot;: 0,
+        &quot;uncheckedKeys&quot;: [],
+        &quot;unmatched&quot;: 0,
+        &quot;updated&quot;: 0
+      },
+      &quot;testFilePath&quot;: &quot;/tmp/RJSCPPF09Y/src/__tests__/Search.js&quot;,
+      &quot;testResults&quot;: [
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Search Movies Test&quot;
+          ],
+          &quot;duration&quot;: 303,
+          &quot;failureDetails&quot;: [
+            {}
+          ],
+          &quot;failureMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function\n    at Object.&lt;anonymous&gt; (/tmp/RJSCPPF09Y/src/__tests__/Search.js:110:20)\n    at _callCircusTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:212:5)\n    at _runTest (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:149:3)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:63:9)\n    at _runTestsForDescribeBlock (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:57:9)\n    at run (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/run.js:25:3)\n    at runAndTransformResultsToJestFormat (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:176:21)\n    at jestAdapter (/tmp/RJSCPPF09Y/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:109:19)\n    at runTestInternal (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:380:16)\n    at runTest (/tmp/RJSCPPF09Y/node_modules/jest-runner/build/runTest.js:472:34)&quot;
+          ],
+          &quot;fullName&quot;: &quot;Search Movies TestWhen the HTTP GET request is successful and an input is given in Search bar and \&quot;Search\&quot; button is clicked, the page should display the movies fetched from the Search API&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;failed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request is successful and an input is given in Search bar and \&quot;Search\&quot; button is clicked, the page should display the movies fetched from the Search API&quot;,
+          &quot;id&quot;: &quot;RJSCPPPIOZ_TEST_18&quot;,
+          &quot;errorMessages&quot;: [
+            &quot;TypeError: expect(...).toBeInTheDocument is not a function&quot;
+          ]
+        }
+      ],
+      &quot;failureMessage&quot;: &quot;  ● :::RJSCPPPIOZ_TEST_SUITE_2:::Search Movies Test › :::RJSCPPPIOZ_TEST_18:::When the HTTP GET request is successful and an input is given in Search bar and \&quot;Search\&quot; button is clicked, the page should display the movies fetched from the Search API:::5:::\n\n    TypeError: expect(...).toBeInTheDocument is not a function\n\n      108 |     })\n      109 |\n    &gt; 110 |     expect(title1).toBeInTheDocument()\n          |                    ^\n      111 |     expect(title2).toBeInTheDocument()\n      112 |   })\n      113 | })\n\n      at Object.&lt;anonymous&gt; (src/__tests__/Search.js:110:20)\n&quot;
+    },
+    {
+      &quot;leaks&quot;: false,
+      &quot;numFailingTests&quot;: 0,
+      &quot;numPassingTests&quot;: 1,
+      &quot;numPendingTests&quot;: 0,
+      &quot;numTodoTests&quot;: 0,
+      &quot;openHandles&quot;: [],
+      &quot;perfStats&quot;: {
+        &quot;end&quot;: 1787488714164,
+        &quot;runtime&quot;: 564,
+        &quot;slow&quot;: false,
+        &quot;start&quot;: 1787488713600
+      },
+      &quot;skipped&quot;: false,
+      &quot;snapshot&quot;: {
+        &quot;added&quot;: 0,
+        &quot;fileDeleted&quot;: false,
+        &quot;matched&quot;: 0,
+        &quot;unchecked&quot;: 0,
+        &quot;uncheckedKeys&quot;: [],
+        &quot;unmatched&quot;: 0,
+        &quot;updated&quot;: 0
+      },
+      &quot;testFilePath&quot;: &quot;/tmp/RJSCPPF09Y/src/App.test.js&quot;,
+      &quot;testResults&quot;: [
+        {
+          &quot;ancestorTitles&quot;: [],
+          &quot;duration&quot;: 3,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;undefined&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;errorMessages&quot;: []
+        }
+      ],
+      &quot;failureMessage&quot;: null
+    }
+  ],
+  &quot;wasInterrupted&quot;: false
+}</div></body></html>

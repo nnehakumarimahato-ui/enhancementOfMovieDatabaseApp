@@ -1,0 +1,46 @@
+.details-container {
+  padding: 32px;
+}
+
+.movie-details-card {
+  display: flex;
+  background-color: #1f1f1f;
+  padding: 24px;
+  border-radius: 8px;
+  margin-bottom: 32px;
+}
+
+.details-poster {
+  width: 250px;
+  border-radius: 8px;
+}
+
+.details-info {
+  margin-left: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+.cast-list {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0;
+}
+
+.cast-item {
+  list-style-type: none;
+  margin: 12px;
+  width: 120px;
+  text-align: center;
+}
+
+.cast-img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.character {
+  color: #888888;
+  font-size: 12px;
+}
